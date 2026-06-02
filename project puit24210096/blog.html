@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SRC Sports Academy Blog — Latest news, sports updates, coach articles, event recaps and community stories from Pentecost University." />
+  <title>Blog | SRC Sports Academy</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+<div id="pageLoader" class="page-loader">
+  <div class="loader-logo">SRC <span>SPORTS</span></div>
+  <div class="loader-bar"><div class="loader-fill"></div></div>
+</div>
+
+<!-- NAVBAR -->
+<nav id="navbar" class="navbar" role="navigation" aria-label="Main navigation">
+  <a href="index.html" class="nav-logo" aria-label="SRC Sports Academy Home">
+    <div class="nav-logo-icon" aria-hidden="true">⚡</div>
+    <span class="nav-logo-text">SRC <span>SPORTS</span></span>
+  </a>
+  <div class="nav-search" role="search" style="position:relative;">
+    <button aria-label="Search">🔍</button>
+    <input type="search" id="desktopSearch" placeholder="Search sports, events…" aria-label="Search the site" />
+    <div id="desktopSearchResults" class="search-results" role="listbox"></div>
+  </div>
+  <ul class="nav-links" role="list">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="new-activities.html">Activities</a></li>
+    <li><a href="events.html">Events</a></li>
+    <li><a href="blog.html" class="active">Blog</a></li>
+    <li><a href="register.html">Register</a></li>
+    <li><a href="booking.html" class="nav-cta">Book Now</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div id="mobileNav" class="nav-mobile" role="navigation" aria-label="Mobile navigation">
+  <div class="nav-mobile-search" role="search" style="position:relative;">
+    <span>🔍</span>
+    <input type="search" id="mobileSearch" placeholder="Search…" aria-label="Mobile search" />
+    <div id="mobileSearchResults" class="search-results" role="listbox"></div>
+  </div>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="new-activities.html">Activities</a>
+  <a href="events.html">Events</a>
+  <a href="blog.html" class="active">Blog</a>
+  <a href="register.html">Register</a>
+  <a href="booking.html">Book Now ⚡</a>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero" aria-labelledby="blog-hero-heading">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">Home</a>
+      <span>›</span>
+      <span aria-current="page">Blog</span>
+    </nav>
+    <div class="page-hero-label">News & Stories</div>
+    <h1 id="blog-hero-heading">Academy Blog<br/>&amp; Updates</h1>
+    <p>Insights from coaches, athlete stories, event recaps, and the latest news from SRC Sports Academy.</p>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     FEATURED POST
+══════════════════════════════════ -->
+<section class="section" aria-labelledby="featured-heading">
+  <div class="container">
+    <span class="label" style="display:block;margin-bottom:1.5rem;">Featured Post</span>
+    <article
+      style="display:grid;grid-template-columns:1fr 1fr;gap:0;background:var(--dark2);border-radius:var(--radius-lg);overflow:hidden;border:1px solid rgba(255,255,255,0.08);transition:var(--transition);"
+      class="reveal"
+      aria-label="Featured blog post"
+    >
+      <div style="overflow:hidden;min-height:340px;">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Taekwondo_at_the_2012_Summer_Olympics_-_Jade_Jones_vs_Hou_Yuzhuo_1.jpg/640px-Taekwondo_at_the_2012_Summer_Olympics_-_Jade_Jones_vs_Hou_Yuzhuo_1.jpg"
+          alt="Taekwondo athletes competing at the Olympics"
+          style="width:100%;height:100%;object-fit:cover;"
+          loading="lazy"
+        />
+      </div>
+      <div style="padding:2.5rem;display:flex;flex-direction:column;justify-content:center;">
+        <div style="display:flex;align-items:center;gap:0.75rem;margin-bottom:1rem;">
+          <span class="blog-card-cat">Featured</span>
+          <span style="font-size:0.8rem;color:var(--gray);">May 10, 2026</span>
+        </div>
+        <h2 style="font-size:clamp(1.4rem,2.5vw,2rem);line-height:1.2;margin-bottom:1rem;">
+          How Four New Sports Are Transforming the SRC Academy Experience
+        </h2>
+        <p style="color:var(--light-gray);font-size:0.9rem;line-height:1.7;margin-bottom:1.5rem;">
+          With the arrival of Wrestling, Taekwondo, Judo, and Volleyball this semester, the SRC Sports Academy has undergone its most significant expansion in six years. We sat down with the SRC President and Head of Sports Development to learn more about the vision behind the expansion and what it means for student-athletes.
+        </p>
+        <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;">
+          <div class="blog-card-author">
+            <div class="author-avatar" aria-hidden="true">KA</div>
+            Kofi Agyemang · Editor
+          </div>
+          <a href="#" class="btn btn-primary btn-sm" aria-label="Read the featured article">Read Full Story →</a>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     BLOG FILTER + SEARCH
+══════════════════════════════════ -->
+<section class="section-sm" aria-label="Blog filter controls">
+  <div class="container">
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:2rem;">
+      <!-- Category Tabs -->
+      <div style="display:flex;gap:0.6rem;flex-wrap:wrap;" role="tablist" aria-label="Filter posts by category">
+        <button class="btn btn-primary btn-sm blog-filter-btn" data-cat="all" role="tab" aria-selected="true">All Posts</button>
+        <button class="btn btn-yellow-outline btn-sm blog-filter-btn" data-cat="news" role="tab" aria-selected="false">📢 News</button>
+        <button class="btn btn-yellow-outline btn-sm blog-filter-btn" data-cat="achievement" role="tab" aria-selected="false">🏆 Achievements</button>
+        <button class="btn btn-yellow-outline btn-sm blog-filter-btn" data-cat="training" role="tab" aria-selected="false">💪 Training</button>
+        <button class="btn btn-yellow-outline btn-sm blog-filter-btn" data-cat="community" role="tab" aria-selected="false">🌍 Community</button>
+        <button class="btn btn-yellow-outline btn-sm blog-filter-btn" data-cat="coaches" role="tab" aria-selected="false">👟 Coaches</button>
+      </div>
+      <!-- Blog Search (jQuery) -->
+      <div style="max-width:260px;width:100%;" role="search">
+        <div class="nav-search" style="border-radius:var(--radius);padding:0.5rem 1rem;">
+          <span>🔍</span>
+          <input type="search" id="blogSearch" placeholder="Search posts…" aria-label="Search blog posts" />
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ BLOG GRID ══ -->
+    <div class="blog-grid" id="blogGrid" role="list">
+
+      <!-- Post 1 -->
+      <article class="blog-card reveal" data-cat="achievement" role="listitem" aria-label="Blog post: Handball gold">
+        <div class="blog-card-img">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Handball_Deutschland_Island_-_2015_World_Championships.jpg/640px-Handball_Deutschland_Island_-_2015_World_Championships.jpg"
+               alt="Handball championship match" loading="lazy" />
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-card-meta">
+            <span class="blog-card-cat">Achievement</span>
+            <span class="blog-card-date">Apr 22, 2026</span>
+          </div>
+          <h3>Our Handball Team Takes Gold at Inter-University Championships</h3>
+          <p>In a thrilling final, the SRC Handball team defeated rivals 28–22, claiming the regional inter-university gold medal for the third consecutive year. Coach Mensah reflects on an unforgettable season.</p>
+          <div class="blog-card-footer">
+            <div class="blog-card-author">
+              <div class="author-avatar" aria-hidden="true">CM</div>
+              Coach Mensah
+            </div>
+            <a href="#" class="btn btn-sm btn-yellow-outline" aria-label="Read more about handball championship">Read More</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Post 2 -->
+      <article class="blog-card reveal" data-cat="training" role="listitem" aria-label="Blog post: Gymnastics equipment">
+        <div class="blog-card-img">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Gymnastics_at_the_2008_Summer_Olympics_-_Men%27s_artistic_team_final_-_China.jpg/640px-Gymnastics_at_the_2008_Summer_Olympics_-_Men%27s_artistic_team_final_-_China.jpg"
+               alt="Olympic gymnastics" loading="lazy" />
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-card-meta">
+            <span class="blog-card-cat">Training</span>
+            <span class="blog-card-date">Apr 15, 2026</span>
+          </div>
+          <h3>New Gymnastics Equipment Arrives — Training Intensifies</h3>
+          <p>Thanks to our community sponsors, the gymnastics hall has been upgraded with professional Olympic-standard equipment ahead of the new season. Coach Diana Asante walks us through the new additions.</p>
+          <div class="blog-card-footer">
+            <div class="blog-card-author">
+              <div class="author-avatar" aria-hidden="true">DA</div>
+              D. Asante
+            </div>
+            <a href="#" class="btn btn-sm btn-yellow-outline" aria-label="Read more about gymnastics equipment">Read More</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Post 3 -->
+      <article class="blog-card reveal" data-cat="news" role="listitem" aria-label="Blog post: Taekwondo launch">
+        <div class="blog-card-img">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Taekwondo_at_the_2012_Summer_Olympics_-_Jade_Jones_vs_Hou_Yuzhuo_1.jpg/640px-Taekwondo_at_the_2012_Summer_Olympics_-_Jade_Jones_vs_Hou_Yuzhuo_1.jpg"
+               alt="Taekwondo match at Olympics" loading="lazy" />
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-card-meta">
+            <span class="blog-card-cat">News</span>
+            <span class="blog-card-date">May 1, 2026</span>
+          </div>
+          <h3>Taekwondo & Judo Programs Now Open for Enrollment</h3>
+          <p>The SRC Sports Academy is proud to announce two new martial arts programs launching this semester with certified Olympic coaches. Spaces are limited — enrol today!</p>
+          <div class="blog-card-footer">
+            <div class="blog-card-author">
+              <div class="author-avatar" aria-hidden="true">SC</div>
+              SRC Council
+            </div>
+            <a href="#" class="btn btn-sm btn-yellow-outline" aria-label="Read more about martial arts programs">Read More</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Post 4 -->
+      <article class="blog-card reveal" data-cat="community" role="listitem" aria-label="Blog post: community outreach">
+        <div class="blog-card-img">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Football_Pallo_valmiina-cropped.jpg/640px-Football_Pallo_valmiina-cropped.jpg"
+               alt="Football" loading="lazy" />
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-card-meta">
+            <span class="blog-card-cat">Community</span>
+            <span class="blog-card-date">Apr 5, 2026</span>
+          </div>
+          <h3>SRC Academy Hosts Free Football Clinic for Local Youth</h3>
+          <p>Over 80 young people from the surrounding community attended our free Saturday football clinic, demonstrating the academy's commitment to grassroots development beyond the university campus.</p>
+          <div class="blog-card-footer">
+            <div class="blog-card-author">
+              <div class="author-avatar" aria-hidden="true">AB</div>
+              A. Boateng
+            </div>
+            <a href="#" class="btn btn-sm btn-yellow-outline" aria-label="Read more about community clinic">Read More</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Post 5 -->
+      <article class="blog-card reveal" data-cat="coaches" role="listitem" aria-label="Blog post: coach spotlight">
+        <div class="blog-card-img">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/2012_Olympic_Games_-_Judo_%287673888564%29.jpg/640px-2012_Olympic_Games_-_Judo_%287673888564%29.jpg"
+               alt="Judo competition" loading="lazy" />
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-card-meta">
+            <span class="blog-card-cat">Coaches</span>
+            <span class="blog-card-date">Mar 28, 2026</span>
+          </div>
+          <h3>Meet Our New Judo Head Coach — Sensei Emmanuel Quaye</h3>
+          <p>A 5th Dan black belt and former national champion, Sensei Quaye brings over 20 years of coaching experience to our new Judo program. We sat down with him to learn his philosophy and ambitions for the academy.</p>
+          <div class="blog-card-footer">
+            <div class="blog-card-author">
+              <div class="author-avatar" aria-hidden="true">EQ</div>
+              E. Quaye
+            </div>
+            <a href="#" class="btn btn-sm btn-yellow-outline" aria-label="Read more about Sensei Quaye">Read More</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Post 6 -->
+      <article class="blog-card reveal" data-cat="achievement" role="listitem" aria-label="Blog post: Table Tennis">
+        <div class="blog-card-img">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Table_Tennis_-_2012_Olympics_-_Qualifying_Round_%287834833584%29.jpg/640px-Table_Tennis_-_2012_Olympics_-_Qualifying_Round_%287834833584%29.jpg"
+               alt="Olympic Table Tennis" loading="lazy" />
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-card-meta">
+            <span class="blog-card-cat">Achievement</span>
+            <span class="blog-card-date">Mar 14, 2026</span>
+          </div>
+          <h3>Ama Owusu Wins National University Table Tennis Title</h3>
+          <p>Level 300 student Ama Owusu claimed the national university table tennis championship, defeating the defending champion 4–1 in a commanding display of skill and composure at the Accra Sports Hall.</p>
+          <div class="blog-card-footer">
+            <div class="blog-card-author">
+              <div class="author-avatar" aria-hidden="true">KA</div>
+              K. Agyemang
+            </div>
+            <a href="#" class="btn btn-sm btn-yellow-outline" aria-label="Read more about Ama's title win">Read More</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Post 7 -->
+      <article class="blog-card reveal" data-cat="training" role="listitem" aria-label="Blog post: Volleyball drills">
+        <div class="blog-card-img">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Volleyball_brasil_usa_2012.jpg/640px-Volleyball_brasil_usa_2012.jpg"
+               alt="Volleyball match" loading="lazy" />
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-card-meta">
+            <span class="blog-card-cat">Training</span>
+            <span class="blog-card-date">Mar 2, 2026</span>
+          </div>
+          <h3>5 Drills Every New Volleyball Player Should Master First</h3>
+          <p>Our new Volleyball Head Coach breaks down the five foundational drills that every beginner should focus on — from the basic serve to the defensive dig — to accelerate their development in the sport.</p>
+          <div class="blog-card-footer">
+            <div class="blog-card-author">
+              <div class="author-avatar" aria-hidden="true">VB</div>
+              Coach Bediako
+            </div>
+            <a href="#" class="btn btn-sm btn-yellow-outline" aria-label="Read more about volleyball drills">Read More</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Post 8 -->
+      <article class="blog-card reveal" data-cat="community" role="listitem" aria-label="Blog post: rugby">
+        <div class="blog-card-img">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Rugby_World_Cup_2011_-_England_v_Scotland_%286299387472%29.jpg/640px-Rugby_World_Cup_2011_-_England_v_Scotland_%286299387472%29.jpg"
+               alt="Rugby World Cup match" loading="lazy" />
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-card-meta">
+            <span class="blog-card-cat">Community</span>
+            <span class="blog-card-date">Feb 20, 2026</span>
+          </div>
+          <h3>Rugby Unites: How the Academy Is Building Bridges Through Sport</h3>
+          <p>The SRC rugby program has been running outreach sessions in three local schools, introducing children to the sport and partnering with parents and teachers to champion the benefits of physical activity.</p>
+          <div class="blog-card-footer">
+            <div class="blog-card-author">
+              <div class="author-avatar" aria-hidden="true">MO</div>
+              M. Owusu
+            </div>
+            <a href="#" class="btn btn-sm btn-yellow-outline" aria-label="Read more about rugby community">Read More</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Post 9 -->
+      <article class="blog-card reveal" data-cat="news" role="listitem" aria-label="Blog post: sponsorship">
+        <div class="blog-card-img">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/2015_Wrestling_World_Championships_-_75_kg_freestyle_-_final.jpg/640px-2015_Wrestling_World_Championships_-_75_kg_freestyle_-_final.jpg"
+               alt="Wrestling championship" loading="lazy" />
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-card-meta">
+            <span class="blog-card-cat">News</span>
+            <span class="blog-card-date">Feb 5, 2026</span>
+          </div>
+          <h3>SRC Academy Secures Major Sponsorship for Wrestling Program</h3>
+          <p>The academy has signed a three-year sponsorship agreement that will fund mats, gear, and travel for the new wrestling team, providing a launchpad for students to compete at the national level.</p>
+          <div class="blog-card-footer">
+            <div class="blog-card-author">
+              <div class="author-avatar" aria-hidden="true">SC</div>
+              SRC Council
+            </div>
+            <a href="#" class="btn btn-sm btn-yellow-outline" aria-label="Read more about wrestling sponsorship">Read More</a>
+          </div>
+        </div>
+      </article>
+
+    </div><!-- end blog-grid -->
+
+    <!-- No results message -->
+    <p id="noResults" style="display:none;text-align:center;color:var(--light-gray);padding:3rem 0;font-size:1rem;">
+      No posts found. Try a different search or category.
+    </p>
+
+    <!-- Load More -->
+    <div style="text-align:center;margin-top:3rem;" class="reveal">
+      <button class="btn btn-yellow-outline" id="loadMoreBtn" aria-label="Load more blog posts">Load More Posts</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" style="display:inline-flex;margin-bottom:0.75rem;" aria-label="SRC Sports Academy">
+          <div class="nav-logo-icon" aria-hidden="true">⚡</div>
+          <span class="nav-logo-text">SRC <span>SPORTS</span></span>
+        </a>
+        <p>Empowering athletes at Pentecost University through excellence in sports development, coaching, and community engagement.</p>
+        <div class="social-links" aria-label="Social media links">
+          <a href="#" class="social-link" aria-label="Facebook">📘</a>
+          <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+          <a href="#" class="social-link" aria-label="Instagram">📸</a>
+          <a href="#" class="social-link" aria-label="YouTube">▶️</a>
+        </div>
+      </div>
+      <nav class="footer-col" aria-label="Quick links">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="new-activities.html">Activities</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="blog.html">Blog</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Categories">
+        <h5>Categories</h5>
+        <ul>
+          <li><a href="#">📢 News</a></li>
+          <li><a href="#">🏆 Achievements</a></li>
+          <li><a href="#">💪 Training Tips</a></li>
+          <li><a href="#">🌍 Community</a></li>
+          <li><a href="#">👟 Coaches Corner</a></li>
+        </ul>
+      </nav>
+      <div class="footer-col">
+        <h5>Newsletter</h5>
+        <p style="font-size:0.85rem;color:var(--light-gray);margin-bottom:0.75rem;">Get new blog posts delivered straight to your inbox.</p>
+        <form class="newsletter-form" aria-label="Newsletter subscription">
+          <input type="email" placeholder="Your email address" aria-label="Email for newsletter" />
+          <button type="submit" aria-label="Subscribe">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 SRC Sports Academy — Pentecost University. All rights reserved.</span>
+      <span>
+        Media sourced from <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a> (CC Licences)
+      </span>
+    </div>
+  </div>
+</footer>
+
+<div id="globalToast" class="toast" role="alert" aria-live="assertive"></div>
+
+<script src="script.js"></script>
+<script>
+  /* ── Blog Category Filter ── */
+  document.querySelectorAll('.blog-filter-btn').forEach(btn => {
+    btn.addEventListener('click', function () {
+      document.querySelectorAll('.blog-filter-btn').forEach(b => {
+        b.classList.remove('btn-primary');
+        b.classList.add('btn-yellow-outline');
+      });
+      this.classList.remove('btn-yellow-outline');
+      this.classList.add('btn-primary');
+
+      const cat = this.dataset.cat;
+      let visible = 0;
+      document.querySelectorAll('.blog-card').forEach(card => {
+        const show = (cat === 'all' || card.dataset.cat === cat);
+        card.style.display = show ? '' : 'none';
+        if (show) visible++;
+      });
+      document.getElementById('noResults').style.display = visible === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* ── Load More (simulated) ── */
+  document.getElementById('loadMoreBtn').addEventListener('click', function () {
+    this.textContent = 'No more posts to load.';
+    this.disabled = true;
+    this.classList.add('btn-outline');
+    this.classList.remove('btn-yellow-outline');
+  });
+</script>
+</body>
+</html>

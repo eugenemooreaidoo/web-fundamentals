@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Explore new and existing sports activities at SRC Sports Academy — Wrestling, Taekwondo, Judo, Volleyball, Football, Rugby and more." />
+  <title>Activities | SRC Sports Academy</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+<div id="pageLoader" class="page-loader">
+  <div class="loader-logo">SRC <span>SPORTS</span></div>
+  <div class="loader-bar"><div class="loader-fill"></div></div>
+</div>
+
+<!-- NAVBAR -->
+<nav id="navbar" class="navbar" role="navigation" aria-label="Main navigation">
+  <a href="index.html" class="nav-logo" aria-label="SRC Sports Academy Home">
+    <div class="nav-logo-icon" aria-hidden="true">⚡</div>
+    <span class="nav-logo-text">SRC <span>SPORTS</span></span>
+  </a>
+  <div class="nav-search" role="search" style="position:relative;">
+    <button aria-label="Search"><span>🔍</span></button>
+    <input type="search" id="desktopSearch" placeholder="Search sports, events…" aria-label="Search" />
+    <div id="desktopSearchResults" class="search-results" role="listbox"></div>
+  </div>
+  <ul class="nav-links" role="list">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="new-activities.html" class="active">Activities</a></li>
+    <li><a href="events.html">Events</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="register.html">Register</a></li>
+    <li><a href="booking.html" class="nav-cta">Book Now</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div id="mobileNav" class="nav-mobile" role="navigation" aria-label="Mobile navigation">
+  <div class="nav-mobile-search" role="search" style="position:relative;">
+    <span>🔍</span>
+    <input type="search" id="mobileSearch" placeholder="Search…" aria-label="Mobile search" />
+    <div id="mobileSearchResults" class="search-results" role="listbox"></div>
+  </div>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="new-activities.html" class="active">Activities</a>
+  <a href="events.html">Events</a>
+  <a href="blog.html">Blog</a>
+  <a href="register.html">Register</a>
+  <a href="booking.html">Book Now ⚡</a>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero" aria-labelledby="act-hero-heading">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">Home</a>
+      <span>›</span>
+      <span aria-current="page">Activities</span>
+    </nav>
+    <div class="page-hero-label">Sports Programs</div>
+    <h1 id="act-hero-heading">New &<br/>Existing Activities</h1>
+    <p>Discover all 10 sports disciplines available at the SRC Sports Academy — from established programs to exciting new additions.</p>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     NEW SPORTS — FEATURE SECTIONS
+══════════════════════════════════ -->
+<section class="section" aria-labelledby="new-sports-heading">
+  <div class="container">
+    <header class="section-header reveal" style="text-align:center;">
+      <span class="label">Newly Launched</span>
+      <h2 id="new-sports-heading">Brand New Sports Programs</h2>
+      <p>The SRC Sports Academy is proud to introduce four exciting new sports disciplines this academic year.</p>
+      <span class="accent-line" style="margin:1rem auto 0;"></span>
+    </header>
+
+    <!-- WRESTLING -->
+    <div class="activity-feature reveal" aria-labelledby="wrestling-heading">
+      <div class="activity-img">
+        <div class="activity-img-badge">NEW</div>
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/2015_Wrestling_World_Championships_-_75_kg_freestyle_-_final.jpg/640px-2015_Wrestling_World_Championships_-_75_kg_freestyle_-_final.jpg"
+          alt="Two wrestlers competing on the mat"
+          loading="lazy"
+        />
+      </div>
+      <div class="activity-info">
+        <div class="activity-label">New Program</div>
+        <h2 id="wrestling-heading">🤼 Wrestling</h2>
+        <p>Our wrestling program covers both freestyle and Greco-Roman disciplines. Students learn proper stance, takedowns, pins, and escapes under the guidance of certified coaches with national competition experience. Training is available for all fitness levels — from complete beginners to competitive athletes.</p>
+        <ul style="color:var(--light-gray);font-size:0.875rem;line-height:2;margin-top:1rem;list-style:none;padding:0;">
+          <li>✅ Freestyle & Greco-Roman disciplines</li>
+          <li>✅ Certified national-level coaching</li>
+          <li>✅ Weekly competitive sparring sessions</li>
+          <li>✅ Beginner to advanced levels</li>
+        </ul>
+        <a href="booking.html" class="btn btn-primary">Book Wrestling Session</a>
+      </div>
+    </div>
+
+    <!-- TAEKWONDO -->
+    <div class="activity-feature reverse reveal" aria-labelledby="tkd-heading">
+      <div class="activity-img">
+        <div class="activity-img-badge">NEW</div>
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Taekwondo_at_the_2012_Summer_Olympics_-_Jade_Jones_vs_Hou_Yuzhuo_1.jpg/640px-Taekwondo_at_the_2012_Summer_Olympics_-_Jade_Jones_vs_Hou_Yuzhuo_1.jpg"
+          alt="Athletes competing in Taekwondo at the Olympics"
+          loading="lazy"
+        />
+      </div>
+      <div class="activity-info">
+        <div class="activity-label">New Program</div>
+        <h2 id="tkd-heading">🥋 Taekwondo</h2>
+        <p>Taekwondo at SRC Sports Academy blends discipline, speed, and dynamic kicking techniques under World Taekwondo Federation guidelines. Our structured belt system allows students to progress from white belt to black belt while competing in inter-university and national tournaments.</p>
+        <ul style="color:var(--light-gray);font-size:0.875rem;line-height:2;margin-top:1rem;list-style:none;padding:0;">
+          <li>✅ WTF-certified belt system (White → Black)</li>
+          <li>✅ Sparring, poomsae & self-defence training</li>
+          <li>✅ National competition pathway</li>
+          <li>✅ All ages and skill levels welcome</li>
+        </ul>
+        <a href="booking.html" class="btn btn-primary">Book Taekwondo Session</a>
+      </div>
+    </div>
+
+    <!-- JUDO -->
+    <div class="activity-feature reveal" aria-labelledby="judo-heading">
+      <div class="activity-img">
+        <div class="activity-img-badge">NEW</div>
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/2012_Olympic_Games_-_Judo_%287673888564%29.jpg/640px-2012_Olympic_Games_-_Judo_%287673888564%29.jpg"
+          alt="Judo athletes competing at the 2012 Olympics"
+          loading="lazy"
+        />
+      </div>
+      <div class="activity-info">
+        <div class="activity-label">New Program</div>
+        <h2 id="judo-heading">🥇 Judo</h2>
+        <p>"The Gentle Way" — Judo is a dynamic combat sport that emphasises balance, leverage, and technique over brute strength. Our IJF-affiliated program covers throws (nage-waza), holds (osae-waza), and ground work (ne-waza), with structured grading examinations held each semester.</p>
+        <ul style="color:var(--light-gray);font-size:0.875rem;line-height:2;margin-top:1rem;list-style:none;padding:0;">
+          <li>✅ IJF-affiliated training system</li>
+          <li>✅ Throws, groundwork & competition</li>
+          <li>✅ Bi-annual grading examinations</li>
+          <li>✅ Character development & discipline focus</li>
+        </ul>
+        <a href="booking.html" class="btn btn-primary">Book Judo Session</a>
+      </div>
+    </div>
+
+    <!-- VOLLEYBALL -->
+    <div class="activity-feature reverse reveal" aria-labelledby="vb-heading">
+      <div class="activity-img">
+        <div class="activity-img-badge">NEW</div>
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Volleyball_brasil_usa_2012.jpg/640px-Volleyball_brasil_usa_2012.jpg"
+          alt="Volleyball match between Brazil and USA"
+          loading="lazy"
+        />
+      </div>
+      <div class="activity-info">
+        <div class="activity-label">New Program</div>
+        <h2 id="vb-heading">🏐 Volleyball</h2>
+        <p>Our volleyball program covers both indoor and beach volleyball, focusing on serving, spiking, setting, and defensive play. Whether you're aiming for the inter-university championships or just want a fun team sport, our coaching staff will help you develop your game in a supportive environment.</p>
+        <ul style="color:var(--light-gray);font-size:0.875rem;line-height:2;margin-top:1rem;list-style:none;padding:0;">
+          <li>✅ Indoor & beach volleyball training</li>
+          <li>✅ Inter-university league participation</li>
+          <li>✅ Technical & tactical coaching</li>
+          <li>✅ Mixed & single-gender teams available</li>
+        </ul>
+        <a href="booking.html" class="btn btn-primary">Book Volleyball Session</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════════════
+     EXISTING SPORTS
+══════════════════════════════════ -->
+<section class="section" style="background:var(--dark2);" aria-labelledby="existing-heading">
+  <div class="container">
+    <header class="section-header reveal" style="text-align:center;">
+      <span class="label">Established Programs</span>
+      <h2 id="existing-heading">Our Existing Sports</h2>
+      <p>World-class coaching and facilities across our six established sports programs.</p>
+      <span class="accent-line" style="margin:1rem auto 0;"></span>
+    </header>
+    <div class="sports-grid" role="list">
+      <article class="sport-card reveal" role="listitem">
+        <div class="sport-card-img">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Football_Pallo_valmiina-cropped.jpg/640px-Football_Pallo_valmiina-cropped.jpg" alt="Football" loading="lazy" />
+        </div>
+        <div class="sport-card-body">
+          <span class="sport-icon">⚽</span>
+          <h4>Football</h4>
+          <p>Structured training from grassroots to competitive 11-a-side. Join our teams today.</p>
+        </div>
+      </article>
+      <article class="sport-card reveal" role="listitem">
+        <div class="sport-card-img">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Rugby_World_Cup_2011_-_England_v_Scotland_%286299387472%29.jpg/640px-Rugby_World_Cup_2011_-_England_v_Scotland_%286299387472%29.jpg" alt="Rugby" loading="lazy" />
+        </div>
+        <div class="sport-card-body">
+          <span class="sport-icon">🏉</span>
+          <h4>Rugby</h4>
+          <p>Full contact and touch rugby programs for all skill levels. Build strength and teamwork.</p>
+        </div>
+      </article>
+      <article class="sport-card reveal" role="listitem">
+        <div class="sport-card-img">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Table_Tennis_-_2012_Olympics_-_Qualifying_Round_%287834833584%29.jpg/640px-Table_Tennis_-_2012_Olympics_-_Qualifying_Round_%287834833584%29.jpg" alt="Table Tennis" loading="lazy" />
+        </div>
+        <div class="sport-card-body">
+          <span class="sport-icon">🏓</span>
+          <h4>Table Tennis</h4>
+          <p>Competitive and recreational play. Regular league tournaments and coaching clinics.</p>
+        </div>
+      </article>
+      <article class="sport-card reveal" role="listitem">
+        <div class="sport-card-img">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Handball_Deutschland_Island_-_2015_World_Championships.jpg/640px-Handball_Deutschland_Island_-_2015_World_Championships.jpg" alt="Handball" loading="lazy" />
+        </div>
+        <div class="sport-card-body">
+          <span class="sport-icon">🤾</span>
+          <h4>Handball</h4>
+          <p>Fast, physical, and exciting. Our handball squad competes at national university level.</p>
+        </div>
+      </article>
+      <article class="sport-card reveal" role="listitem">
+        <div class="sport-card-img">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Gymnastics_at_the_2008_Summer_Olympics_-_Men%27s_artistic_team_final_-_China.jpg/640px-Gymnastics_at_the_2008_Summer_Olympics_-_Men%27s_artistic_team_final_-_China.jpg" alt="Gymnastics" loading="lazy" />
+        </div>
+        <div class="sport-card-body">
+          <span class="sport-icon">🤸</span>
+          <h4>Gymnastics</h4>
+          <p>Artistic and rhythmic gymnastics with Olympic-standard equipment and instruction.</p>
+        </div>
+      </article>
+      <article class="sport-card reveal" role="listitem">
+        <div class="sport-card-img">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Ballerina_Postcard_Crop.jpg/480px-Ballerina_Postcard_Crop.jpg" alt="Ballet" loading="lazy" />
+        </div>
+        <div class="sport-card-body">
+          <span class="sport-icon">🩰</span>
+          <h4>Ballet</h4>
+          <p>Classical ballet technique for beginners and advanced students. Performance opportunities available.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════════════
+     FAQ / COMMUNITY Q&A
+══════════════════════════════════ -->
+<section class="section" aria-labelledby="faq-heading">
+  <div class="container" style="max-width:800px;">
+    <header class="section-header reveal" style="text-align:center;">
+      <span class="label">Community Q&A</span>
+      <h2 id="faq-heading">Frequently Asked Questions</h2>
+      <span class="accent-line" style="margin:1rem auto 0;"></span>
+    </header>
+    <div class="faq-list reveal" role="list">
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" aria-expanded="false" aria-controls="faq1">
+          Do I need prior experience to join a new activity?
+          <span class="faq-toggle" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" id="faq1">No prior experience is needed for any of our programs. Our coaches design sessions for complete beginners and progress you at your own pace. We have separate beginner, intermediate, and advanced groups for most sports.</div>
+      </div>
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" aria-expanded="false" aria-controls="faq2">
+          Are the new sports open to non-university community members?
+          <span class="faq-toggle" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" id="faq2">Yes! The SRC Sports Academy welcomes local community members aged 10 and above. A separate community membership rate applies. Please visit the Register page to sign up or contact us for more information.</div>
+      </div>
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" aria-expanded="false" aria-controls="faq3">
+          What equipment do I need to bring?
+          <span class="faq-toggle" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" id="faq3">The academy provides all specialised equipment (gis for Judo/Taekwondo, mats for Wrestling, etc.) for training sessions. You only need comfortable sports clothing and appropriate footwear. Personal equipment can be purchased through our recommended suppliers at discounted rates.</div>
+      </div>
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" aria-expanded="false" aria-controls="faq4">
+          How do I enrol in a specific sport?
+          <span class="faq-toggle" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" id="faq4">Simply visit our Register page to create an account, then use the Book Online page to schedule your first session. You can also walk in during open days. Our administrative team is available Monday–Friday, 8AM–5PM for assistance.</div>
+      </div>
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" aria-expanded="false" aria-controls="faq5">
+          Are there competitive pathways for students who excel?
+          <span class="faq-toggle" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" id="faq5">Absolutely. Top-performing athletes are selected for our competitive squads which represent the university in inter-university championships, regional tournaments, and national competitions. We have partnerships with national sports federations to support promising athletes further.</div>
+      </div>
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" aria-expanded="false" aria-controls="faq6">
+          What are the training session times?
+          <span class="faq-toggle" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" id="faq6">Sessions run on weekday mornings (6AM–8AM), weekday evenings (5PM–8PM), and weekend mornings (7AM–12PM). Specific schedules per sport are available on the Events page and in the booking system.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section style="background:var(--yellow);padding:4rem 4vw;text-align:center;">
+  <div class="container">
+    <div class="reveal">
+      <h2 style="color:var(--black);font-size:clamp(1.8rem,4vw,3rem);">Ready to Try a New Sport?</h2>
+      <p style="color:rgba(0,0,0,0.65);font-size:1rem;max-width:420px;margin:0.75rem auto 1.75rem;">Book your first session today — first trial sessions are free for all new activities!</p>
+      <a href="booking.html" class="btn btn-primary" style="background:var(--black);color:var(--white);">Book a Free Trial ⚡</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" style="display:inline-flex;margin-bottom:0.75rem;">
+          <div class="nav-logo-icon" aria-hidden="true">⚡</div>
+          <span class="nav-logo-text">SRC <span>SPORTS</span></span>
+        </a>
+        <p>Empowering athletes at Pentecost University through excellence in sports development, coaching, and community engagement.</p>
+        <div class="social-links" aria-label="Social media links">
+          <a href="#" class="social-link" aria-label="Facebook">📘</a>
+          <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+          <a href="#" class="social-link" aria-label="Instagram">📸</a>
+          <a href="#" class="social-link" aria-label="YouTube">▶️</a>
+        </div>
+      </div>
+      <nav class="footer-col" aria-label="Quick links">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="new-activities.html">Activities</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="blog.html">Blog</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Sports">
+        <h5>New Sports</h5>
+        <ul>
+          <li><a href="#wrestling-heading">Wrestling</a></li>
+          <li><a href="#tkd-heading">Taekwondo</a></li>
+          <li><a href="#judo-heading">Judo</a></li>
+          <li><a href="#vb-heading">Volleyball</a></li>
+        </ul>
+      </nav>
+      <div class="footer-col">
+        <h5>Newsletter</h5>
+        <p style="font-size:0.85rem;color:var(--light-gray);margin-bottom:0.75rem;">Stay updated with academy news.</p>
+        <form class="newsletter-form" aria-label="Newsletter">
+          <input type="email" placeholder="Your email address" aria-label="Email" />
+          <button type="submit" aria-label="Subscribe">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 SRC Sports Academy — Pentecost University. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<div id="globalToast" class="toast" role="alert" aria-live="assertive"></div>
+<script src="script.js"></script>
+</body>
+</html>

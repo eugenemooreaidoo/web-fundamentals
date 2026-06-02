@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Register with SRC Sports Academy — Create your account, choose your membership plan, and subscribe to our newsletter." />
+  <title>Register | SRC Sports Academy</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+<div id="pageLoader" class="page-loader">
+  <div class="loader-logo">SRC <span>SPORTS</span></div>
+  <div class="loader-bar"><div class="loader-fill"></div></div>
+</div>
+
+<!-- NAVBAR -->
+<nav id="navbar" class="navbar" role="navigation" aria-label="Main navigation">
+  <a href="index.html" class="nav-logo" aria-label="SRC Sports Academy Home">
+    <div class="nav-logo-icon" aria-hidden="true">⚡</div>
+    <span class="nav-logo-text">SRC <span>SPORTS</span></span>
+  </a>
+  <div class="nav-search" role="search" style="position:relative;">
+    <button aria-label="Search">🔍</button>
+    <input type="search" id="desktopSearch" placeholder="Search sports, events…" aria-label="Search the site" />
+    <div id="desktopSearchResults" class="search-results" role="listbox"></div>
+  </div>
+  <ul class="nav-links" role="list">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="new-activities.html">Activities</a></li>
+    <li><a href="events.html">Events</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="register.html" class="active">Register</a></li>
+    <li><a href="booking.html" class="nav-cta">Book Now</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div id="mobileNav" class="nav-mobile" role="navigation" aria-label="Mobile navigation">
+  <div class="nav-mobile-search" role="search" style="position:relative;">
+    <span>🔍</span>
+    <input type="search" id="mobileSearch" placeholder="Search…" aria-label="Mobile search" />
+    <div id="mobileSearchResults" class="search-results" role="listbox"></div>
+  </div>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="new-activities.html">Activities</a>
+  <a href="events.html">Events</a>
+  <a href="blog.html">Blog</a>
+  <a href="register.html" class="active">Register</a>
+  <a href="booking.html">Book Now ⚡</a>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero" aria-labelledby="reg-hero-heading">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">Home</a>
+      <span>›</span>
+      <span aria-current="page">Register</span>
+    </nav>
+    <div class="page-hero-label">Join the Academy</div>
+    <h1 id="reg-hero-heading">Create Your<br/>Academy Account</h1>
+    <p>Register in minutes. Choose your membership plan and start your sports journey at SRC Sports Academy today.</p>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     REGISTER SECTION
+══════════════════════════════════ -->
+<section class="section" aria-labelledby="reg-form-heading">
+  <div class="container">
+    <div class="register-wrap">
+
+      <!-- ── LEFT: REGISTRATION FORM ── -->
+      <div>
+        <header class="section-header reveal">
+          <span class="label">New Member Registration</span>
+          <h2 id="reg-form-heading">Your Details</h2>
+          <p>All fields marked <span style="color:var(--yellow);">*</span> are required. Registration is free.</p>
+          <span class="accent-line"></span>
+        </header>
+
+        <div class="form-card reveal">
+          <form id="registrationForm" novalidate aria-label="Member registration form">
+
+            <!-- ── PERSONAL INFO ── -->
+            <h4 style="font-size:1rem;color:var(--yellow);margin-bottom:1.25rem;padding-bottom:0.5rem;border-bottom:1px solid rgba(255,214,0,0.2);">
+              👤 Personal Information
+            </h4>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="regFirstName">First Name <span class="required">*</span></label>
+                <input
+                  type="text" id="regFirstName" name="firstName"
+                  class="form-control" placeholder="e.g. Kwame"
+                  required aria-required="true" autocomplete="given-name"
+                />
+                <div class="form-error" role="alert"></div>
+              </div>
+              <div class="form-group">
+                <label for="regLastName">Last Name <span class="required">*</span></label>
+                <input
+                  type="text" id="regLastName" name="lastName"
+                  class="form-control" placeholder="e.g. Asante"
+                  required aria-required="true" autocomplete="family-name"
+                />
+                <div class="form-error" role="alert"></div>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="regEmail">Email Address <span class="required">*</span></label>
+                <input
+                  type="email" id="regEmail" name="email"
+                  class="form-control" placeholder="your@email.com"
+                  required aria-required="true" autocomplete="email"
+                />
+                <div class="form-error" role="alert"></div>
+                <div class="form-hint">We'll send your confirmation to this address.</div>
+              </div>
+              <div class="form-group">
+                <label for="regPhone">Phone Number <span class="required">*</span></label>
+                <input
+                  type="tel" id="regPhone" name="phone"
+                  class="form-control" placeholder="+233 XX XXX XXXX"
+                  required aria-required="true" autocomplete="tel"
+                />
+                <div class="form-error" role="alert"></div>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="regDob">Date of Birth <span class="required">*</span></label>
+                <input
+                  type="date" id="regDob" name="dob"
+                  class="form-control"
+                  required aria-required="true" autocomplete="bday"
+                />
+                <div class="form-error" role="alert"></div>
+              </div>
+              <div class="form-group">
+                <label for="regGender">Gender <span class="required">*</span></label>
+                <select id="regGender" name="gender" class="form-control" required aria-required="true">
+                  <option value="" disabled selected>Select gender</option>
+                  <option value="male">Male</option>
+                  <option value="female">Female</option>
+                  <option value="other">Other / Prefer not to say</option>
+                </select>
+                <div class="form-error" role="alert"></div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="regAddress">Residential Address</label>
+              <input
+                type="text" id="regAddress" name="address"
+                class="form-control" placeholder="e.g. East Legon, Accra"
+                autocomplete="street-address"
+              />
+            </div>
+
+            <!-- ── ACADEMIC / MEMBERSHIP INFO ── -->
+            <h4 style="font-size:1rem;color:var(--yellow);margin:1.75rem 0 1.25rem;padding-bottom:0.5rem;border-bottom:1px solid rgba(255,214,0,0.2);">
+              🎓 Membership Information
+            </h4>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="regMembership">Membership Type <span class="required">*</span></label>
+                <select id="regMembership" name="membershipType" class="form-control" required aria-required="true">
+                  <option value="" disabled selected>Select membership type</option>
+                  <option value="student">Student — Pentecost University</option>
+                  <option value="staff">University Staff</option>
+                  <option value="community">Community Member</option>
+                  <option value="youth">Youth (Under 18)</option>
+                </select>
+                <div class="form-error" role="alert"></div>
+              </div>
+              <div class="form-group">
+                <label for="regStudentId">Student / Staff ID</label>
+                <input
+                  type="text" id="regStudentId" name="studentId"
+                  class="form-control" placeholder="e.g. PU/2024/CS/001"
+                />
+                <div class="form-hint">Required for students and staff.</div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="regSports">Sports of Interest <span class="required">*</span></label>
+              <select id="regSports" name="sports" class="form-control" required aria-required="true">
+                <option value="" disabled selected>Choose your primary sport</option>
+                <optgroup label="🆕 New Programs">
+                  <option value="wrestling">🤼 Wrestling</option>
+                  <option value="taekwondo">🥋 Taekwondo</option>
+                  <option value="judo">🥋 Judo</option>
+                  <option value="volleyball">🏐 Volleyball</option>
+                </optgroup>
+                <optgroup label="📌 Existing Programs">
+                  <option value="football">⚽ Football</option>
+                  <option value="rugby">🏉 Rugby</option>
+                  <option value="ballet">🩰 Ballet</option>
+                  <option value="tabletennis">🏓 Table Tennis</option>
+                  <option value="handball">🤾 Handball</option>
+                  <option value="gymnastics">🤸 Gymnastics</option>
+                </optgroup>
+              </select>
+              <div class="form-error" role="alert"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="regExperience">Experience Level <span class="required">*</span></label>
+              <select id="regExperience" name="experience" class="form-control" required aria-required="true">
+                <option value="" disabled selected>Select your experience level</option>
+                <option value="beginner">Beginner — No prior experience</option>
+                <option value="intermediate">Intermediate — Some training background</option>
+                <option value="advanced">Advanced — Competitive athlete</option>
+              </select>
+              <div class="form-error" role="alert"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="regGoals">Your Goals / Why Are You Joining?</label>
+              <textarea
+                id="regGoals" name="goals"
+                class="form-control"
+                placeholder="e.g. I want to improve fitness, learn a martial art, represent the university…"
+                rows="3"
+                aria-label="Your goals for joining the academy"
+              ></textarea>
+            </div>
+
+            <!-- ── ACCOUNT SECURITY ── -->
+            <h4 style="font-size:1rem;color:var(--yellow);margin:1.75rem 0 1.25rem;padding-bottom:0.5rem;border-bottom:1px solid rgba(255,214,0,0.2);">
+              🔒 Account Security
+            </h4>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="regPassword">Password <span class="required">*</span></label>
+                <div style="position:relative;">
+                  <input
+                    type="password" id="regPassword" name="password"
+                    class="form-control" placeholder="Min. 8 characters"
+                    required aria-required="true" autocomplete="new-password"
+                    style="padding-right:3rem;"
+                  />
+                  <button
+                    type="button" id="togglePassword"
+                    style="position:absolute;right:0.75rem;top:50%;transform:translateY(-50%);color:var(--gray);font-size:1rem;"
+                    aria-label="Toggle password visibility"
+                  >👁️</button>
+                </div>
+                <div class="form-error" role="alert"></div>
+                <!-- Password strength bar -->
+                <div style="margin-top:0.5rem;">
+                  <div style="height:4px;background:var(--dark3);border-radius:4px;overflow:hidden;">
+                    <div id="passwordStrengthBar" style="height:100%;width:0;border-radius:4px;transition:all 0.3s ease;"></div>
+                  </div>
+                  <div id="passwordStrengthLabel" style="font-size:0.72rem;color:var(--gray);margin-top:0.3rem;"></div>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="regConfirmPassword">Confirm Password <span class="required">*</span></label>
+                <input
+                  type="password" id="regConfirmPassword" name="confirmPassword"
+                  class="form-control" placeholder="Re-enter your password"
+                  required aria-required="true" autocomplete="new-password"
+                />
+                <div class="form-error" role="alert"></div>
+              </div>
+            </div>
+
+            <!-- ── NEWSLETTER & PREFERENCES ── -->
+            <h4 style="font-size:1rem;color:var(--yellow);margin:1.75rem 0 1.25rem;padding-bottom:0.5rem;border-bottom:1px solid rgba(255,214,0,0.2);">
+              📬 Communication Preferences
+            </h4>
+
+            <div class="form-group" style="display:flex;flex-direction:column;gap:0.85rem;">
+              <label class="checkbox-group">
+                <input type="checkbox" name="newsletter" id="regNewsletter" aria-label="Subscribe to newsletter" />
+                <span>📰 Subscribe to the SRC Sports Academy newsletter — receive weekly news, event alerts, and coaching tips.</span>
+              </label>
+              <label class="checkbox-group">
+                <input type="checkbox" name="smsAlerts" id="regSms" aria-label="Receive SMS alerts" />
+                <span>📱 Receive SMS alerts for upcoming events, session reminders, and last-minute changes.</span>
+              </label>
+              <label class="checkbox-group">
+                <input type="checkbox" name="sponsorships" id="regSponsor" aria-label="Receive sponsorship opportunities" />
+                <span>🏆 Notify me about sponsorship opportunities, scholarships, and competitive pathways.</span>
+              </label>
+            </div>
+
+            <div class="divider" style="margin:1.75rem 0;"></div>
+
+            <!-- CAPTCHA -->
+            <div class="form-group">
+              <div class="captcha-box" role="group" aria-label="CAPTCHA human verification">
+                <input type="checkbox" id="captchaCheck" name="captcha" aria-label="I am not a robot" />
+                <label for="captchaCheck">I'm not a robot</label>
+                <div class="captcha-logo" aria-hidden="true">🛡️<br/>reCAPTCHA</div>
+              </div>
+            </div>
+
+            <!-- Terms & Privacy -->
+            <div class="form-group">
+              <label class="checkbox-group">
+                <input type="checkbox" name="terms" required aria-required="true" id="regTerms" aria-label="Agree to terms" />
+                <span>
+                  I agree to the SRC Sports Academy
+                  <a href="#" style="color:var(--yellow);text-decoration:underline;">Terms &amp; Conditions</a>,
+                  <a href="#" style="color:var(--yellow);text-decoration:underline;">Privacy Policy</a>,
+                  and confirm that all information provided is accurate. <span class="required">*</span>
+                </span>
+              </label>
+            </div>
+
+            <!-- Submit -->
+            <button
+              type="submit"
+              class="btn btn-primary btn-lg"
+              style="width:100%;justify-content:center;margin-top:0.5rem;"
+              aria-label="Create your SRC Sports Academy account"
+            >
+              ⚡ Create My Account
+            </button>
+
+            <p style="text-align:center;font-size:0.85rem;color:var(--gray);margin-top:1.25rem;">
+              Already have an account?
+              <a href="#" style="color:var(--yellow);">Sign In here</a>
+            </p>
+
+          </form>
+        </div>
+      </div>
+
+      <!-- ── RIGHT: SIDEBAR ── -->
+      <aside class="register-aside" aria-label="Membership information">
+
+        <!-- Hero image -->
+        <div class="register-aside-img reveal">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/2012_Olympic_Games_-_Judo_%287673888564%29.jpg/640px-2012_Olympic_Games_-_Judo_%287673888564%29.jpg"
+            alt="Athletes competing — join the academy"
+            loading="lazy"
+          />
+        </div>
+
+        <!-- Why Join -->
+        <div style="background:var(--dark2);border:1px solid rgba(255,255,255,0.08);border-radius:var(--radius-lg);padding:1.75rem;margin-bottom:1.5rem;" class="reveal" role="complementary" aria-label="Why join the academy">
+          <h4 style="color:var(--yellow);font-size:1.1rem;margin-bottom:1.25rem;">🌟 Why Join Us?</h4>
+          <ul style="list-style:none;padding:0;display:flex;flex-direction:column;gap:0.75rem;">
+            <li style="display:flex;gap:0.75rem;align-items:flex-start;font-size:0.875rem;color:var(--light-gray);">
+              <span style="color:var(--yellow);min-width:20px;">✅</span>
+              <span>Access to 10+ professional sports programs</span>
+            </li>
+            <li style="display:flex;gap:0.75rem;align-items:flex-start;font-size:0.875rem;color:var(--light-gray);">
+              <span style="color:var(--yellow);min-width:20px;">✅</span>
+              <span>Certified coaches with national &amp; international experience</span>
+            </li>
+            <li style="display:flex;gap:0.75rem;align-items:flex-start;font-size:0.875rem;color:var(--light-gray);">
+              <span style="color:var(--yellow);min-width:20px;">✅</span>
+              <span>Olympic-standard training equipment and facilities</span>
+            </li>
+            <li style="display:flex;gap:0.75rem;align-items:flex-start;font-size:0.875rem;color:var(--light-gray);">
+              <span style="color:var(--yellow);min-width:20px;">✅</span>
+              <span>Competitive pathways to national &amp; regional tournaments</span>
+            </li>
+            <li style="display:flex;gap:0.75rem;align-items:flex-start;font-size:0.875rem;color:var(--light-gray);">
+              <span style="color:var(--yellow);min-width:20px;">✅</span>
+              <span>Scholarship &amp; sponsorship opportunities for top athletes</span>
+            </li>
+            <li style="display:flex;gap:0.75rem;align-items:flex-start;font-size:0.875rem;color:var(--light-gray);">
+              <span style="color:var(--yellow);min-width:20px;">✅</span>
+              <span>Vibrant community of 500+ student-athletes</span>
+            </li>
+            <li style="display:flex;gap:0.75rem;align-items:flex-start;font-size:0.875rem;color:var(--light-gray);">
+              <span style="color:var(--yellow);min-width:20px;">✅</span>
+              <span>First trial sessions FREE for all new activities</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Membership Plans -->
+        <div class="reveal" role="complementary" aria-label="Membership plans">
+          <h4 style="color:var(--yellow);font-size:1.1rem;margin-bottom:1rem;">💳 Membership Plans</h4>
+
+          <div class="plan-card active" aria-label="Student membership plan">
+            <div style="display:flex;justify-content:space-between;align-items:center;">
+              <h4>🎓 Student</h4>
+              <div class="badge badge-yellow">Popular</div>
+            </div>
+            <div class="plan-price">GHS 40 <span>/ semester</span></div>
+            <p>Full access for enrolled Pentecost University students. Includes all training sessions and competitions.</p>
+          </div>
+
+          <div class="plan-card" aria-label="Community membership plan">
+            <h4>🌍 Community</h4>
+            <div class="plan-price">GHS 80 <span>/ month</span></div>
+            <p>Open to all local community members aged 10+. Access to all programs and open events.</p>
+          </div>
+
+          <div class="plan-card" aria-label="Youth membership plan">
+            <h4>⭐ Youth (Under 18)</h4>
+            <div class="plan-price">GHS 25 <span>/ month</span></div>
+            <p>Discounted plan for young athletes. Parent/guardian consent required at registration.</p>
+          </div>
+
+          <div class="plan-card" aria-label="Staff membership plan">
+            <h4>🏫 Staff</h4>
+            <div class="plan-price">GHS 30 <span>/ semester</span></div>
+            <p>Exclusive rate for Pentecost University staff members. Valid staff ID required.</p>
+          </div>
+        </div>
+
+        <!-- Contact -->
+        <div style="background:var(--dark2);border:1px solid rgba(255,255,255,0.08);border-radius:var(--radius-lg);padding:1.5rem;margin-top:1.5rem;" class="reveal" role="complementary" aria-label="Contact for registration help">
+          <h4 style="color:var(--yellow);font-size:1rem;margin-bottom:0.75rem;">📞 Need Help Registering?</h4>
+          <p style="font-size:0.83rem;color:var(--light-gray);margin-bottom:0.75rem;">Visit us in person at the Sports Complex or reach out during office hours.</p>
+          <p style="font-size:0.85rem;"><a href="tel:+233000000000" style="color:var(--yellow);" aria-label="Call us">📞 +233 00 000 0000</a></p>
+          <p style="font-size:0.85rem;margin-top:0.4rem;"><a href="mailto:sports@pentvars.edu.gh" style="color:var(--yellow);" aria-label="Email us">✉️ sports@pentvars.edu.gh</a></p>
+          <p style="font-size:0.83rem;color:var(--gray);margin-top:0.5rem;">Mon – Fri &nbsp;·&nbsp; 8:00 AM – 5:00 PM</p>
+        </div>
+
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" style="display:inline-flex;margin-bottom:0.75rem;" aria-label="SRC Sports Academy">
+          <div class="nav-logo-icon" aria-hidden="true">⚡</div>
+          <span class="nav-logo-text">SRC <span>SPORTS</span></span>
+        </a>
+        <p>Empowering athletes at Pentecost University through excellence in sports development, coaching, and community engagement.</p>
+        <div class="social-links" aria-label="Social media links">
+          <a href="#" class="social-link" aria-label="Facebook">📘</a>
+          <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+          <a href="#" class="social-link" aria-label="Instagram">📸</a>
+          <a href="#" class="social-link" aria-label="YouTube">▶️</a>
+        </div>
+      </div>
+      <nav class="footer-col" aria-label="Quick links">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="new-activities.html">Activities</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="blog.html">Blog</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Get involved">
+        <h5>Get Involved</h5>
+        <ul>
+          <li><a href="register.html">Register</a></li>
+          <li><a href="booking.html">Book a Session</a></li>
+          <li><a href="events.html">Upcoming Events</a></li>
+        </ul>
+      </nav>
+      <div class="footer-col">
+        <h5>Newsletter</h5>
+        <p style="font-size:0.85rem;color:var(--light-gray);margin-bottom:0.75rem;">Stay updated with the latest from the academy.</p>
+        <form class="newsletter-form" aria-label="Newsletter subscription">
+          <input type="email" placeholder="Your email address" aria-label="Email for newsletter" />
+          <button type="submit" aria-label="Subscribe">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 SRC Sports Academy — Pentecost University. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<div id="globalToast" class="toast" role="alert" aria-live="assertive"></div>
+
+<script src="script.js"></script>
+<script>
+  /* ── Password visibility toggle ── */
+  const toggleBtn = document.getElementById('togglePassword');
+  const passInput = document.getElementById('regPassword');
+  if (toggleBtn && passInput) {
+    toggleBtn.addEventListener('click', () => {
+      const isPassword = passInput.type === 'password';
+      passInput.type = isPassword ? 'text' : 'password';
+      toggleBtn.textContent = isPassword ? '🙈' : '👁️';
+      toggleBtn.setAttribute('aria-label', isPassword ? 'Hide password' : 'Show password');
+    });
+  }
+
+  /* ── Password strength indicator ── */
+  const strengthBar   = document.getElementById('passwordStrengthBar');
+  const strengthLabel = document.getElementById('passwordStrengthLabel');
+  if (passInput && strengthBar && strengthLabel) {
+    passInput.addEventListener('input', function () {
+      const val = this.value;
+      let score = 0;
+      if (val.length >= 8)              score++;
+      if (/[A-Z]/.test(val))            score++;
+      if (/[0-9]/.test(val))            score++;
+      if (/[^A-Za-z0-9]/.test(val))     score++;
+
+      const levels = [
+        { width: '0%',   color: 'transparent', label: '' },
+        { width: '25%',  color: '#e05050',      label: '⚠️ Weak' },
+        { width: '50%',  color: '#f08c00',      label: '🔸 Fair' },
+        { width: '75%',  color: '#32c864',      label: '✅ Good' },
+        { width: '100%', color: 'var(--yellow)', label: '🔒 Strong' },
+      ];
+
+      const lvl = levels[score] || levels[0];
+      strengthBar.style.width       = lvl.width;
+      strengthBar.style.background  = lvl.color;
+      strengthLabel.textContent     = lvl.label;
+      strengthLabel.style.color     = lvl.color;
+    });
+  }
+
+  /* ── Confirm password match ── */
+  const confirmPass = document.getElementById('regConfirmPassword');
+  if (confirmPass && passInput) {
+    confirmPass.addEventListener('blur', function () {
+      const errEl = this.parentElement.querySelector('.form-error');
+      if (this.value && this.value !== passInput.value) {
+        this.classList.add('error');
+        if (errEl) { errEl.textContent = 'Passwords do not match.'; errEl.classList.add('show'); }
+      } else if (this.value) {
+        this.classList.remove('error');
+        this.classList.add('success');
+        if (errEl) errEl.classList.remove('show');
+      }
+    });
+  }
+
+  /* ── Membership plan selector ── */
+  document.querySelectorAll('.plan-card').forEach(card => {
+    card.addEventListener('click', function () {
+      document.querySelectorAll('.plan-card').forEach(c => c.classList.remove('active'));
+      this.classList.add('active');
+
+      const planMap = {
+        '🎓 Student':       'student',
+        '🌍 Community':     'community',
+        '⭐ Youth (Under 18)': 'youth',
+        '🏫 Staff':         'staff',
+      };
+      const heading = this.querySelector('h4').textContent.trim();
+      const select  = document.getElementById('regMembership');
+      if (select && planMap[heading]) select.value = planMap[heading];
+    });
+  });
+</script>
+</body>
+</html>

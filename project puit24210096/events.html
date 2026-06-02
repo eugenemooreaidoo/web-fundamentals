@@ -1,0 +1,313 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Upcoming sports events, fixtures, competitions and schedules at SRC Sports Academy — Pentecost University." />
+  <title>Events | SRC Sports Academy</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+<div id="pageLoader" class="page-loader">
+  <div class="loader-logo">SRC <span>SPORTS</span></div>
+  <div class="loader-bar"><div class="loader-fill"></div></div>
+</div>
+
+<!-- NAVBAR -->
+<nav id="navbar" class="navbar" role="navigation" aria-label="Main navigation">
+  <a href="index.html" class="nav-logo" aria-label="SRC Sports Academy Home">
+    <div class="nav-logo-icon" aria-hidden="true">⚡</div>
+    <span class="nav-logo-text">SRC <span>SPORTS</span></span>
+  </a>
+  <div class="nav-search" role="search" style="position:relative;">
+    <button aria-label="Search">🔍</button>
+    <input type="search" id="desktopSearch" placeholder="Search sports, events…" aria-label="Search" />
+    <div id="desktopSearchResults" class="search-results" role="listbox"></div>
+  </div>
+  <ul class="nav-links" role="list">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="new-activities.html">Activities</a></li>
+    <li><a href="events.html" class="active">Events</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="register.html">Register</a></li>
+    <li><a href="booking.html" class="nav-cta">Book Now</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div id="mobileNav" class="nav-mobile" role="navigation" aria-label="Mobile navigation">
+  <div class="nav-mobile-search" role="search" style="position:relative;">
+    <span>🔍</span>
+    <input type="search" id="mobileSearch" placeholder="Search…" aria-label="Mobile search" />
+    <div id="mobileSearchResults" class="search-results" role="listbox"></div>
+  </div>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="new-activities.html">Activities</a>
+  <a href="events.html" class="active">Events</a>
+  <a href="blog.html">Blog</a>
+  <a href="register.html">Register</a>
+  <a href="booking.html">Book Now ⚡</a>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero" aria-labelledby="events-hero-heading">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">Home</a>
+      <span>›</span>
+      <span aria-current="page">Events</span>
+    </nav>
+    <div class="page-hero-label">Calendar & Fixtures</div>
+    <h1 id="events-hero-heading">Upcoming Events<br/>&amp; Fixtures</h1>
+    <p>Stay up-to-date with all SRC Sports Academy competitions, open days, tournaments, and training camps.</p>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     EVENTS MAIN
+══════════════════════════════════ -->
+<section class="section" aria-labelledby="upcoming-heading">
+  <div class="container">
+    <header class="section-header reveal">
+      <span class="label">What's Coming Up</span>
+      <h2 id="upcoming-heading">Upcoming Events</h2>
+      <span class="accent-line"></span>
+    </header>
+
+    <!-- Event Search -->
+    <div style="margin-bottom:2rem;max-width:400px;" role="search">
+      <div class="nav-search" style="border-radius:var(--radius);padding:0.6rem 1rem;">
+        <button aria-label="Search events">🔍</button>
+        <input type="search" id="eventSearch" placeholder="Filter events…" aria-label="Filter events list" />
+      </div>
+    </div>
+
+    <!-- Filter Tabs -->
+    <div style="display:flex;gap:0.75rem;flex-wrap:wrap;margin-bottom:2.5rem;" role="tablist" aria-label="Filter events by sport">
+      <button class="btn btn-primary btn-sm" data-filter="all" role="tab" aria-selected="true" onclick="filterEvents(this,'all')">All</button>
+      <button class="btn btn-yellow-outline btn-sm" data-filter="football" role="tab" aria-selected="false" onclick="filterEvents(this,'football')">⚽ Football</button>
+      <button class="btn btn-yellow-outline btn-sm" data-filter="rugby" role="tab" aria-selected="false" onclick="filterEvents(this,'rugby')">🏉 Rugby</button>
+      <button class="btn btn-yellow-outline btn-sm" data-filter="martial" role="tab" aria-selected="false" onclick="filterEvents(this,'martial')">🥋 Martial Arts</button>
+      <button class="btn btn-yellow-outline btn-sm" data-filter="volleyball" role="tab" aria-selected="false" onclick="filterEvents(this,'volleyball')">🏐 Volleyball</button>
+      <button class="btn btn-yellow-outline btn-sm" data-filter="open" role="tab" aria-selected="false" onclick="filterEvents(this,'open')">🎪 Open Days</button>
+    </div>
+
+    <div class="events-list" id="eventsContainer" role="list">
+
+      <article class="event-card reveal" data-cat="open" role="listitem" aria-label="Academy Open Day event">
+        <div class="event-date" aria-label="Date: May 20, 2026">
+          <div class="day">20</div>
+          <div class="month">May</div>
+        </div>
+        <div class="event-info">
+          <h4>🎪 Academy Open Day — New Activities Launch</h4>
+          <p style="font-size:0.85rem;color:var(--light-gray);">Experience our four new sports — free trial sessions all day. Coaches will be present for demonstrations and Q&A.</p>
+          <div class="event-meta">
+            <span aria-label="Time">🕐 9:00 AM – 4:00 PM</span>
+            <span aria-label="Location">📍 Main Sports Complex</span>
+            <span aria-label="Attendance expected">👥 Open to All</span>
+          </div>
+        </div>
+        <div class="event-actions">
+          <span class="badge badge-green">Free Entry</span>
+          <a href="booking.html" class="btn btn-sm btn-primary" aria-label="Register for open day">Register</a>
+        </div>
+      </article>
+
+      <article class="event-card reveal" data-cat="football" role="listitem" aria-label="Football League event">
+        <div class="event-date" aria-label="Date: May 24, 2026">
+          <div class="day">24</div>
+          <div class="month">May</div>
+        </div>
+        <div class="event-info">
+          <h4>⚽ Inter-University Football League — Match Day 4</h4>
+          <p style="font-size:0.85rem;color:var(--light-gray);">SRC vs KNUST in what promises to be a thrilling league encounter. Come and support your academy!</p>
+          <div class="event-meta">
+            <span>🕑 2:00 PM KO</span>
+            <span>📍 University Football Pitch</span>
+            <span>👥 Est. 600 spectators</span>
+          </div>
+        </div>
+        <div class="event-actions">
+          <span class="badge badge-yellow">Home Game</span>
+          <a href="booking.html" class="btn btn-sm btn-primary" aria-label="Get tickets for football match">Get Tickets</a>
+        </div>
+      </article>
+
+      <article class="event-card reveal" data-cat="martial" role="listitem" aria-label="Taekwondo grading event">
+        <div class="event-date" aria-label="Date: May 31, 2026">
+          <div class="day">31</div>
+          <div class="month">May</div>
+        </div>
+        <div class="event-info">
+          <h4>🥋 Taekwondo Belt Grading — First Semester Examination</h4>
+          <p style="font-size:0.85rem;color:var(--light-gray);">Students enrolled in our Taekwondo program will participate in their first formal belt grading examination.</p>
+          <div class="event-meta">
+            <span>🕗 7:00 AM – 12:00 PM</span>
+            <span>📍 Indoor Dojo, Block B</span>
+            <span>👥 Enrolled students only</span>
+          </div>
+        </div>
+        <div class="event-actions">
+          <span class="badge badge-yellow">Members</span>
+          <a href="register.html" class="btn btn-sm btn-yellow-outline" aria-label="Register for Taekwondo">Register</a>
+        </div>
+      </article>
+
+      <article class="event-card reveal" data-cat="volleyball" role="listitem" aria-label="Volleyball tournament">
+        <div class="event-date" aria-label="Date: June 7, 2026">
+          <div class="day">07</div>
+          <div class="month">Jun</div>
+        </div>
+        <div class="event-info">
+          <h4>🏐 SRC Volleyball Invitational Tournament</h4>
+          <p style="font-size:0.85rem;color:var(--light-gray);">Six university teams compete in our inaugural volleyball tournament. Mixed and women's categories available.</p>
+          <div class="event-meta">
+            <span>🕗 8:00 AM – 6:00 PM</span>
+            <span>📍 Sports Hall, Main Campus</span>
+            <span>👥 Teams of 6</span>
+          </div>
+        </div>
+        <div class="event-actions">
+          <span class="badge badge-green">Open Entry</span>
+          <a href="booking.html" class="btn btn-sm btn-primary" aria-label="Register team for volleyball tournament">Enter Team</a>
+        </div>
+      </article>
+
+      <article class="event-card reveal" data-cat="rugby" role="listitem" aria-label="Rugby 7s tournament">
+        <div class="event-date" aria-label="Date: June 14, 2026">
+          <div class="day">14</div>
+          <div class="month">Jun</div>
+        </div>
+        <div class="event-info">
+          <h4>🏉 University Rugby 7s Championship</h4>
+          <p style="font-size:0.85rem;color:var(--light-gray);">Our rugby 7s team hosts the national university championship. 12 teams, 2 days of action-packed rugby.</p>
+          <div class="event-meta">
+            <span>🕗 8:00 AM – 7:00 PM</span>
+            <span>📍 Rugby Grounds, Campus East</span>
+            <span>👥 1,200+ Expected</span>
+          </div>
+        </div>
+        <div class="event-actions">
+          <span class="badge badge-yellow">Championship</span>
+          <a href="booking.html" class="btn btn-sm btn-primary" aria-label="Get tickets for rugby championship">Get Tickets</a>
+        </div>
+      </article>
+
+      <article class="event-card reveal" data-cat="martial" role="listitem" aria-label="Judo competition">
+        <div class="event-date" aria-label="Date: June 21, 2026">
+          <div class="day">21</div>
+          <div class="month">Jun</div>
+        </div>
+        <div class="event-info">
+          <h4>🥇 Regional Judo & Wrestling Open Competition</h4>
+          <p style="font-size:0.85rem;color:var(--light-gray);">Regional athletes compete across weight categories in both judo and wrestling disciplines. Medals awarded.</p>
+          <div class="event-meta">
+            <span>🕗 9:00 AM – 5:00 PM</span>
+            <span>📍 Indoor Arena, Block C</span>
+            <span>👥 Registered competitors</span>
+          </div>
+        </div>
+        <div class="event-actions">
+          <span class="badge badge-yellow">Competition</span>
+          <a href="register.html" class="btn btn-sm btn-yellow-outline" aria-label="Register for judo competition">Compete</a>
+        </div>
+      </article>
+
+      <article class="event-card reveal" data-cat="open" role="listitem" aria-label="Community sports day">
+        <div class="event-date" aria-label="Date: July 5, 2026">
+          <div class="day">05</div>
+          <div class="month">Jul</div>
+        </div>
+        <div class="event-info">
+          <h4>🌍 Community Sports Day — Annual Festival</h4>
+          <p style="font-size:0.85rem;color:var(--light-gray);">An inclusive festival celebrating sports and community. All residents welcome. Activities for children, youth and adults.</p>
+          <div class="event-meta">
+            <span>🕗 9:00 AM – 5:00 PM</span>
+            <span>📍 Entire Campus Grounds</span>
+            <span>👥 All Ages Welcome</span>
+          </div>
+        </div>
+        <div class="event-actions">
+          <span class="badge badge-green">Free Event</span>
+          <a href="register.html" class="btn btn-sm btn-primary" aria-label="Register for community sports day">RSVP Free</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" style="display:inline-flex;margin-bottom:0.75rem;">
+          <div class="nav-logo-icon" aria-hidden="true">⚡</div>
+          <span class="nav-logo-text">SRC <span>SPORTS</span></span>
+        </a>
+        <p>Empowering athletes at Pentecost University through excellence in sports development.</p>
+        <div class="social-links" aria-label="Social media">
+          <a href="#" class="social-link" aria-label="Facebook">📘</a>
+          <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+          <a href="#" class="social-link" aria-label="Instagram">📸</a>
+          <a href="#" class="social-link" aria-label="YouTube">▶️</a>
+        </div>
+      </div>
+      <nav class="footer-col" aria-label="Quick links">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="new-activities.html">Activities</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="blog.html">Blog</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Get involved">
+        <h5>Get Involved</h5>
+        <ul>
+          <li><a href="register.html">Register</a></li>
+          <li><a href="booking.html">Book Session</a></li>
+        </ul>
+      </nav>
+      <div class="footer-col">
+        <h5>Newsletter</h5>
+        <p style="font-size:0.85rem;color:var(--light-gray);margin-bottom:0.75rem;">Get event notifications straight to your inbox.</p>
+        <form class="newsletter-form" aria-label="Newsletter">
+          <input type="email" placeholder="Your email address" aria-label="Email" />
+          <button type="submit" aria-label="Subscribe">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 SRC Sports Academy — Pentecost University. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<div id="globalToast" class="toast" role="alert" aria-live="assertive"></div>
+
+<script src="script.js"></script>
+<script>
+function filterEvents(btn, cat) {
+  document.querySelectorAll('[onclick^="filterEvents"]').forEach(b => {
+    b.className = b.className.replace('btn-primary', 'btn-yellow-outline');
+  });
+  btn.className = btn.className.replace('btn-yellow-outline', 'btn-primary');
+
+  document.querySelectorAll('.event-card').forEach(card => {
+    if (cat === 'all' || card.dataset.cat === cat) {
+      card.style.display = '';
+    } else {
+      card.style.display = 'none';
+    }
+  });
+}
+</script>

@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="About SRC Sports Academy — Our mission, vision, values, and the story behind Pentecost University's premier sports development hub." />
+  <title>About Us | SRC Sports Academy</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+<!-- PAGE LOADER -->
+<div id="pageLoader" class="page-loader">
+  <div class="loader-logo">SRC <span>SPORTS</span></div>
+  <div class="loader-bar"><div class="loader-fill"></div></div>
+</div>
+
+<!-- NAVBAR -->
+<nav id="navbar" class="navbar" role="navigation" aria-label="Main navigation">
+  <a href="index.html" class="nav-logo" aria-label="SRC Sports Academy Home">
+    <div class="nav-logo-icon" aria-hidden="true">⚡</div>
+    <span class="nav-logo-text">SRC <span>SPORTS</span></span>
+  </a>
+  <div class="nav-search" role="search" style="position:relative;">
+    <button aria-label="Search"><span>🔍</span></button>
+    <input type="search" id="desktopSearch" placeholder="Search sports, events…" aria-label="Search the site" />
+    <div id="desktopSearchResults" class="search-results" role="listbox"></div>
+  </div>
+  <ul class="nav-links" role="list">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html" class="active">About</a></li>
+    <li><a href="new-activities.html">Activities</a></li>
+    <li><a href="events.html">Events</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="register.html">Register</a></li>
+    <li><a href="booking.html" class="nav-cta">Book Now</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div id="mobileNav" class="nav-mobile" role="navigation" aria-label="Mobile navigation">
+  <div class="nav-mobile-search" role="search" style="position:relative;">
+    <span>🔍</span>
+    <input type="search" id="mobileSearch" placeholder="Search…" aria-label="Mobile search" />
+    <div id="mobileSearchResults" class="search-results" role="listbox"></div>
+  </div>
+  <a href="index.html">Home</a>
+  <a href="about.html" class="active">About</a>
+  <a href="new-activities.html">Activities</a>
+  <a href="events.html">Events</a>
+  <a href="blog.html">Blog</a>
+  <a href="register.html">Register</a>
+  <a href="booking.html">Book Now ⚡</a>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero" aria-labelledby="about-hero-heading">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">Home</a>
+      <span aria-hidden="true">›</span>
+      <span aria-current="page">About</span>
+    </nav>
+    <div class="page-hero-label">Who We Are</div>
+    <h1 id="about-hero-heading">About SRC<br />Sports Academy</h1>
+    <p>Fuelled by passion, guided by excellence — building champions since 2018.</p>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     ABOUT INTRO
+══════════════════════════════════ -->
+<section class="section" aria-labelledby="overview-heading">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-img-wrap reveal">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Table_Tennis_-_2012_Olympics_-_Qualifying_Round_%287834833584%29.jpg/640px-Table_Tennis_-_2012_Olympics_-_Qualifying_Round_%287834833584%29.jpg"
+          alt="SRC Sports Academy athletes in training"
+          loading="lazy"
+        />
+        <div class="about-img-accent" aria-hidden="true">
+          <div class="big">2018</div>
+          <div class="small">Founded</div>
+        </div>
+      </div>
+      <div class="reveal">
+        <span class="label">Our Story</span>
+        <h2 id="overview-heading">Built for Champions, Backed by Community</h2>
+        <span class="accent-line"></span>
+        <p style="color:var(--light-gray);margin-top:1.5rem;line-height:1.8;">
+          The SRC Sports Academy was established by the Student Representative Council of Pentecost University to harness the untapped athletic potential within the university and surrounding community. What began as an informal football club in 2018 has grown into a fully-funded, multi-sport institution offering 10+ disciplines under one roof.
+        </p>
+        <p style="color:var(--light-gray);margin-top:1rem;line-height:1.8;">
+          Backed by grants from national sports bodies, community partnerships, and the university's own development fund, we operate state-of-the-art training facilities, employ certified coaches, and compete at national and regional levels.
+        </p>
+        <div style="display:flex;gap:1.5rem;margin-top:2rem;flex-wrap:wrap;">
+          <a href="register.html" class="btn btn-primary">Join the Academy</a>
+          <a href="booking.html" class="btn btn-yellow-outline">Book a Session</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════════════
+     MISSION / VISION / VALUES
+══════════════════════════════════ -->
+<section class="section" style="background:var(--dark2);" aria-labelledby="mvv-heading">
+  <div class="container">
+    <header class="section-header reveal" style="text-align:center;">
+      <span class="label">Our Foundation</span>
+      <h2 id="mvv-heading">Mission, Vision & Values</h2>
+      <span class="accent-line" style="margin:1rem auto 0;"></span>
+    </header>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2rem;margin-top:1rem;">
+      <div class="value-card reveal" aria-label="Mission statement">
+        <div class="icon" aria-hidden="true">🎯</div>
+        <h4>Our Mission</h4>
+        <p>To identify, develop, and empower athletes through structured sports programs that promote physical excellence, teamwork, discipline, and community spirit at Pentecost University and beyond.</p>
+      </div>
+      <div class="value-card reveal" aria-label="Vision statement">
+        <div class="icon" aria-hidden="true">🌟</div>
+        <h4>Our Vision</h4>
+        <p>To become the leading regional sports institution in West Africa — a cradle of champions, known for academic-athletic integration, inclusivity, and sustainable sports development.</p>
+      </div>
+      <div class="value-card reveal" aria-label="Commitment statement">
+        <div class="icon" aria-hidden="true">🤝</div>
+        <h4>Our Commitment</h4>
+        <p>We are committed to building an inclusive environment where every student-athlete, regardless of background, has equal access to world-class coaching, facilities, and competitive opportunities.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════════════
+     VALUES GRID
+══════════════════════════════════ -->
+<section class="section" aria-labelledby="core-values-heading">
+  <div class="container">
+    <header class="section-header reveal">
+      <span class="label">Core Principles</span>
+      <h2 id="core-values-heading">What We Stand For</h2>
+      <span class="accent-line"></span>
+    </header>
+    <div class="values-grid" role="list">
+      <div class="value-card reveal" role="listitem">
+        <div class="icon" aria-hidden="true">⚡</div>
+        <h4>Excellence</h4>
+        <p>We pursue the highest standards in everything — from training routines to community outreach and academic performance.</p>
+      </div>
+      <div class="value-card reveal" role="listitem">
+        <div class="icon" aria-hidden="true">🌍</div>
+        <h4>Inclusivity</h4>
+        <p>Sport is for everyone. We welcome athletes of all abilities, genders, and backgrounds to train and compete with us.</p>
+      </div>
+      <div class="value-card reveal" role="listitem">
+        <div class="icon" aria-hidden="true">💪</div>
+        <h4>Resilience</h4>
+        <p>We cultivate a never-give-up mindset that extends from the training ground into every aspect of student life.</p>
+      </div>
+      <div class="value-card reveal" role="listitem">
+        <div class="icon" aria-hidden="true">🏆</div>
+        <h4>Achievement</h4>
+        <p>Celebrating every milestone — from a first training session to an inter-university trophy — we recognise effort and growth.</p>
+      </div>
+      <div class="value-card reveal" role="listitem">
+        <div class="icon" aria-hidden="true">🤝</div>
+        <h4>Community</h4>
+        <p>We serve not just the university but the wider local community, creating pathways into sport for young people everywhere.</p>
+      </div>
+      <div class="value-card reveal" role="listitem">
+        <div class="icon" aria-hidden="true">📚</div>
+        <h4>Academic Balance</h4>
+        <p>We believe sport and scholarship complement each other — our programs are designed to support, not conflict with, academic success.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     FUNDING SOURCES
+══════════════════════════════════ -->
+<section class="section" style="background:var(--dark2);" aria-labelledby="funding-heading">
+  <div class="container">
+    <header class="section-header reveal" style="text-align:center;">
+      <span class="label">Support & Funding</span>
+      <h2 id="funding-heading">Who Backs Us</h2>
+      <p>Our academy thrives thanks to the generous support of institutions, communities, and partners who believe in the power of sport.</p>
+      <span class="accent-line" style="margin:1rem auto 0;"></span>
+    </header>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.5rem;margin-top:1rem;" role="list" aria-label="Funding sources">
+      <div style="background:var(--dark3);border-radius:var(--radius-lg);padding:1.75rem;text-align:center;border:1px solid rgba(255,255,255,0.06);" class="reveal" role="listitem">
+        <div style="font-size:2.5rem;margin-bottom:0.75rem;" aria-hidden="true">🏫</div>
+        <h4 style="font-size:1rem;margin-bottom:0.4rem;">Pentecost University</h4>
+        <p style="font-size:0.8rem;color:var(--light-gray);">Core institutional funding and facility support.</p>
+      </div>
+      <div style="background:var(--dark3);border-radius:var(--radius-lg);padding:1.75rem;text-align:center;border:1px solid rgba(255,255,255,0.06);" class="reveal" role="listitem">
+        <div style="font-size:2.5rem;margin-bottom:0.75rem;" aria-hidden="true">🏛️</div>
+        <h4 style="font-size:1rem;margin-bottom:0.4rem;">Ghana Sports Authority</h4>
+        <p style="font-size:0.8rem;color:var(--light-gray);">Government sports development grant funding.</p>
+      </div>
+      <div style="background:var(--dark3);border-radius:var(--radius-lg);padding:1.75rem;text-align:center;border:1px solid rgba(255,255,255,0.06);" class="reveal" role="listitem">
+        <div style="font-size:2.5rem;margin-bottom:0.75rem;" aria-hidden="true">🤲</div>
+        <h4 style="font-size:1rem;margin-bottom:0.4rem;">Community Partners</h4>
+        <p style="font-size:0.8rem;color:var(--light-gray);">Local businesses and community donations.</p>
+      </div>
+      <div style="background:var(--dark3);border-radius:var(--radius-lg);padding:1.75rem;text-align:center;border:1px solid rgba(255,255,255,0.06);" class="reveal" role="listitem">
+        <div style="font-size:2.5rem;margin-bottom:0.75rem;" aria-hidden="true">🌐</div>
+        <h4 style="font-size:1rem;margin-bottom:0.4rem;">International Bodies</h4>
+        <p style="font-size:0.8rem;color:var(--light-gray);">FIFA, World Judo Federation, and other global sports organisations.</p>
+      </div>
+      <div style="background:var(--dark3);border-radius:var(--radius-lg);padding:1.75rem;text-align:center;border:1px solid rgba(255,255,255,0.06);" class="reveal" role="listitem">
+        <div style="font-size:2.5rem;margin-bottom:0.75rem;" aria-hidden="true">📣</div>
+        <h4 style="font-size:1rem;margin-bottom:0.4rem;">Alumni Network</h4>
+        <p style="font-size:0.8rem;color:var(--light-gray);">Contributions from SRC graduates and former athletes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" style="display:inline-flex;margin-bottom:0.75rem;" aria-label="SRC Sports Academy">
+          <div class="nav-logo-icon" aria-hidden="true">⚡</div>
+          <span class="nav-logo-text">SRC <span>SPORTS</span></span>
+        </a>
+        <p>Empowering athletes at Pentecost University through excellence in sports development, coaching, and community engagement.</p>
+        <div class="social-links" aria-label="Social media links">
+          <a href="#" class="social-link" aria-label="Facebook">📘</a>
+          <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+          <a href="#" class="social-link" aria-label="Instagram">📸</a>
+          <a href="#" class="social-link" aria-label="YouTube">▶️</a>
+        </div>
+      </div>
+      <nav class="footer-col" aria-label="Quick links">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="new-activities.html">Activities</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="blog.html">Blog</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Get involved">
+        <h5>Get Involved</h5>
+        <ul>
+          <li><a href="register.html">Register</a></li>
+          <li><a href="booking.html">Book a Session</a></li>
+          <li><a href="events.html">Upcoming Events</a></li>
+          <li><a href="blog.html">Blog</a></li>
+        </ul>
+      </nav>
+      <div class="footer-col">
+        <h5>Newsletter</h5>
+        <p style="font-size:0.85rem;color:var(--light-gray);margin-bottom:0.75rem;">Stay updated with the latest news from the academy.</p>
+        <form class="newsletter-form" aria-label="Newsletter subscription">
+          <input type="email" placeholder="Your email address" aria-label="Email for newsletter" />
+          <button type="submit" aria-label="Subscribe">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 SRC Sports Academy — Pentecost University. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<div id="globalToast" class="toast" role="alert" aria-live="assertive"></div>
+<script src="script.js"></script>
+</body>
+</html>

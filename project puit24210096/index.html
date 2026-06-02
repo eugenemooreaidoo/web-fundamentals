@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SRC Sports Academy — Pentecost University's premier sports development hub. Join elite training in Football, Wrestling, Taekwondo, Judo, Volleyball and more." />
+  <title>SRC Sports Academy | Home</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- jQuery (required for page search) -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+<!-- PAGE LOADER -->
+<div id="pageLoader" class="page-loader">
+  <div class="loader-logo">SRC <span>SPORTS</span></div>
+  <div class="loader-bar"><div class="loader-fill"></div></div>
+</div>
+
+<!-- NAVBAR -->
+<nav id="navbar" class="navbar" role="navigation" aria-label="Main navigation">
+  <a href="index.html" class="nav-logo" aria-label="SRC Sports Academy Home">
+    <div class="nav-logo-icon" aria-hidden="true">⚡</div>
+    <span class="nav-logo-text">SRC <span>SPORTS</span></span>
+  </a>
+
+  <!-- Desktop Search -->
+  <div class="nav-search" role="search" style="position:relative;">
+    <button aria-label="Search"><span>🔍</span></button>
+    <input type="search" id="desktopSearch" placeholder="Search sports, events…" aria-label="Search the site" />
+    <div id="desktopSearchResults" class="search-results" role="listbox" aria-label="Search suggestions"></div>
+  </div>
+
+  <ul class="nav-links" role="list">
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="new-activities.html">Activities</a></li>
+    <li><a href="events.html">Events</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="register.html">Register</a></li>
+    <li><a href="booking.html" class="nav-cta">Book Now</a></li>
+  </ul>
+
+  <button class="hamburger" id="hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE NAV -->
+<div id="mobileNav" class="nav-mobile" role="navigation" aria-label="Mobile navigation">
+  <div class="nav-mobile-search" role="search" style="position:relative;">
+    <span>🔍</span>
+    <input type="search" id="mobileSearch" placeholder="Search…" aria-label="Mobile search" />
+    <div id="mobileSearchResults" class="search-results" role="listbox"></div>
+  </div>
+  <a href="index.html" class="active">Home</a>
+  <a href="about.html">About</a>
+  <a href="new-activities.html">Activities</a>
+  <a href="events.html">Events</a>
+  <a href="blog.html">Blog</a>
+  <a href="register.html">Register</a>
+  <a href="booking.html">Book Now ⚡</a>
+</div>
+
+<!-- ══════════════════════════════════
+     HERO SECTION
+══════════════════════════════════ -->
+<section class="hero" aria-label="Hero banner">
+  <!-- Background image fallback -->
+  <div class="hero-bg-img" role="img" aria-label="Athletes in action"></div>
+
+  <!-- Background Video (auto-play, muted, loop) -->
+  
+
+  <div class="hero-content">
+    <div class="hero-label" aria-label="Tagline">Pentecost University · SRC Initiative</div>
+    <h1>
+      Train Hard.
+      <span>Play Bold.</span>
+    </h1>
+    <p class="hero-sub">
+      Join the SRC Sports Academy — where champions are forged. World-class coaching,
+      10+ sports disciplines, and a community built on passion.
+    </p>
+    <div class="hero-actions">
+      <a href="booking.html" class="btn btn-primary btn-lg" aria-label="Book a training session">
+        ⚡ Book a Session
+      </a>
+      <a href="new-activities.html" class="btn btn-outline btn-lg" aria-label="Explore our sports">
+        Explore Sports →
+      </a>
+    </div>
+  </div>
+
+  <!-- Visitor Counter -->
+  <div class="visitor-badge" aria-live="polite" aria-label="Site visitor counter">
+    <div class="count" id="visitorCount">0</div>
+    <div class="count-label">Total Visitors</div>
+  </div>
+
+  <!-- Scroll Indicator -->
+  <div class="hero-scroll-indicator" aria-hidden="true">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     STATS BAR
+══════════════════════════════════ -->
+<div class="stats-bar reveal" role="region" aria-label="Academy statistics">
+  <div class="stat-item">
+    <div class="stat-number">10+</div>
+    <div class="stat-label">Sports Offered</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-number">500+</div>
+    <div class="stat-label">Active Athletes</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-number">25</div>
+    <div class="stat-label">Expert Coaches</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-number">8</div>
+    <div class="stat-label">Trophies Won</div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════
+     SPORTS GRID
+══════════════════════════════════ -->
+<section class="section" id="sports" aria-labelledby="sports-heading">
+  <div class="container">
+    <header class="section-header reveal">
+      <span class="label">Our Programs</span>
+      <h2 id="sports-heading">All Sports Disciplines</h2>
+      <p>From legacy programs to exciting new additions — there's a sport for every athlete at SRC Sports Academy.</p>
+      <span class="accent-line"></span>
+    </header>
+
+    <!-- Filter Tabs -->
+    <div style="display:flex;gap:0.75rem;flex-wrap:wrap;margin-bottom:2rem;" role="tablist" aria-label="Filter sports by category">
+      <button class="btn btn-primary btn-sm sport-tab active" data-cat="all" role="tab" aria-selected="true">All Sports</button>
+      <button class="btn btn-yellow-outline btn-sm sport-tab" data-cat="existing" role="tab" aria-selected="false">Existing</button>
+      <button class="btn btn-yellow-outline btn-sm sport-tab" data-cat="new" role="tab" aria-selected="false">New Activities</button>
+    </div>
+
+    <div class="sports-grid" role="list">
+      <!-- Existing Sports -->
+      <article class="sport-card reveal" data-cat="existing" role="listitem">
+        <div class="sport-card-img">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Football_Pallo_valmiina-cropped.jpg/640px-Football_Pallo_valmiina-cropped.jpg" alt="Football" loading="lazy" />
+        </div>
+        <div class="sport-card-body">
+          <span class="sport-icon">⚽</span>
+          <h4>Football</h4>
+          <p>Elite coaching for all skill levels. Train with our championship-winning squad.</p>
+        </div>
+      </article>
+      <article class="sport-card reveal" data-cat="existing" role="listitem">
+        <div class="sport-card-img">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Rugby_World_Cup_2011_-_England_v_Scotland_%286299387472%29.jpg/640px-Rugby_World_Cup_2011_-_England_v_Scotland_%286299387472%29.jpg" alt="Rugby players in action" loading="lazy" />
+        </div>
+        <div class="sport-card-body">
+          <span class="sport-icon">🏉</span>
+          <h4>Rugby</h4>
+          <p>Develop strength, teamwork, and tactical play in our structured rugby program.</p>
+        </div>
+      </article>
+      <article class="sport-card reveal" data-cat="existing" role="listitem">
+        <div class="sport-card-img">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Good_Food_Display_-_NCI_Visuals_Online.jpg/640px-Good_Food_Display_-_NCI_Visuals_Online.jpg" alt="Ballet performance" loading="lazy" style="object-position:top;" />
+        </div>
+        <div class="sport-card-body">
+          <span class="sport-icon">🩰</span>
+          <h4>Ballet</h4>
+          <p>Grace, discipline, and artistry. Our ballet classes welcome beginners to advanced.</p>
+        </div>
+      </article>
+      <article class="sport-card reveal" data-cat="existing" role="listitem">
+        <div class="sport-card-img">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Table_Tennis_-_2012_Olympics_-_Qualifying_Round_%287834833584%29.jpg/640px-Table_Tennis_-_2012_Olympics_-_Qualifying_Round_%287834833584%29.jpg" alt="Table Tennis" loading="lazy" />
+        </div>
+        <div class="sport-card-body">
+          <span class="sport-icon">🏓</span>
+          <h4>Table Tennis</h4>
+          <p>Speed, reflexes, precision. Join our competitive table tennis leagues and training.</p>
+        </div>
+      </article>
+      <article class="sport-card reveal" data-cat="existing" role="listitem">
+        <div class="sport-card-img">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Handball_Deutschland_Island_-_2015_World_Championships.jpg/640px-Handball_Deutschland_Island_-_2015_World_Championships.jpg" alt="Handball match" loading="lazy" />
+        </div>
+        <div class="sport-card-body">
+          <span class="sport-icon">🤾</span>
+          <h4>Handball</h4>
+          <p>Fast-paced and electrifying. Train with our experienced handball coaches.</p>
+        </div>
+      </article>
+      <article class="sport-card reveal" data-cat="existing" role="listitem">
+        <div class="sport-card-img">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Gymnastics_at_the_2008_Summer_Olympics_-_Men%27s_artistic_team_final_-_China.jpg/640px-Gymnastics_at_the_2008_Summer_Olympics_-_Men%27s_artistic_team_final_-_China.jpg" alt="Gymnastics" loading="lazy" />
+        </div>
+        <div class="sport-card-body">
+          <span class="sport-icon">🤸</span>
+          <h4>Gymnastics</h4>
+          <p>Build flexibility, strength, and coordination in our fully equipped gym.</p>
+        </div>
+      </article>
+      <!-- New Sports -->
+      <article class="sport-card reveal" data-cat="new" role="listitem">
+        <div class="sport-card-img">
+          <div class="sport-badge">NEW</div>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/WWE_-_The_Undertaker_at_WWE_Raw_2012.jpg/640px-WWE_-_The_Undertaker_at_WWE_Raw_2012.jpg" alt="Wrestling" loading="lazy" />
+        </div>
+        <div class="sport-card-body">
+          <span class="sport-icon">🤼</span>
+          <h4>Wrestling</h4>
+          <p>Master takedowns, pins, and grappling technique in our new wrestling program.</p>
+        </div>
+      </article>
+      <article class="sport-card reveal" data-cat="new" role="listitem">
+        <div class="sport-card-img">
+          <div class="sport-badge">NEW</div>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Taekwondo_at_the_2012_Summer_Olympics_-_Jade_Jones_vs_Hou_Yuzhuo_1.jpg/640px-Taekwondo_at_the_2012_Summer_Olympics_-_Jade_Jones_vs_Hou_Yuzhuo_1.jpg" alt="Taekwondo" loading="lazy" />
+        </div>
+        <div class="sport-card-body">
+          <span class="sport-icon">🥋</span>
+          <h4>Taekwondo</h4>
+          <p>Discipline, speed, and power. Train for belts or competition in our dojo.</p>
+        </div>
+      </article>
+      <article class="sport-card reveal" data-cat="new" role="listitem">
+        <div class="sport-card-img">
+          <div class="sport-badge">NEW</div>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/2012_Olympic_Games_-_Judo_%287673888564%29.jpg/640px-2012_Olympic_Games_-_Judo_%287673888564%29.jpg" alt="Judo" loading="lazy" />
+        </div>
+        <div class="sport-card-body">
+          <span class="sport-icon">🥇</span>
+          <h4>Judo</h4>
+          <p>The gentle way. Learn throws, holds, and character through our Judo program.</p>
+        </div>
+      </article>
+      <article class="sport-card reveal" data-cat="new" role="listitem">
+        <div class="sport-card-img">
+          <div class="sport-badge">NEW</div>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Volleyball_brasil_usa_2012.jpg/640px-Volleyball_brasil_usa_2012.jpg" alt="Volleyball" loading="lazy" />
+        </div>
+        <div class="sport-card-body">
+          <span class="sport-icon">🏐</span>
+          <h4>Volleyball</h4>
+          <p>Spike, serve, and save. Our volleyball program covers beach and indoor play.</p>
+        </div>
+      </article>
+    </div>
+
+    <div style="text-align:center;margin-top:3rem;" class="reveal">
+      <a href="new-activities.html" class="btn btn-yellow-outline">View All Activities →</a>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════════════
+     MEDIA COVERAGE SECTION
+══════════════════════════════════ -->
+<section class="section" aria-labelledby="media-heading">
+  <div class="container">
+    <header class="section-header reveal">
+      <span class="label">Media Coverage</span>
+      <h2 id="media-heading">Sports in the Spotlight</h2>
+      <p>Watch highlights, Olympic coverage, and academy news from around the sporting world.</p>
+      <span class="accent-line"></span>
+    </header>
+    <div class="media-grid reveal">
+      <div class="media-embed" aria-label="Embedded YouTube sports video">
+        <!-- Olympics official channel — Creative Commons / public broadcast -->
+        <iframe
+          src="https://www.youtube.com/embed/cFZSXsOOBjs?rel=0&modestbranding=1"
+          title="Olympic Highlights"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+          loading="lazy"
+          aria-label="YouTube video: Olympic sports highlights">
+        </iframe>
+      </div>
+      <div class="media-embed" aria-label="Embedded YouTube sports video 2">
+        <iframe
+          src="https://www.youtube.com/embed/2lAe1cqCOXo?rel=0&modestbranding=1"
+          title="Sports News Highlights"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+          loading="lazy"
+          aria-label="YouTube video: Sports news highlights">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════════════
+     LATEST BLOG PREVIEW
+══════════════════════════════════ -->
+<section class="section" aria-labelledby="blog-heading">
+  <div class="container">
+    <header class="section-header reveal">
+      <span class="label">From the Academy</span>
+      <h2 id="blog-heading">Latest News & Updates</h2>
+      <span class="accent-line"></span>
+    </header>
+    <div class="blog-grid">
+      <article class="blog-card reveal" aria-label="Blog post">
+        <div class="blog-card-img">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Taekwondo_at_the_2012_Summer_Olympics_-_Jade_Jones_vs_Hou_Yuzhuo_1.jpg/640px-Taekwondo_at_the_2012_Summer_Olympics_-_Jade_Jones_vs_Hou_Yuzhuo_1.jpg" alt="Taekwondo launch" loading="lazy" />
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-card-meta">
+            <span class="blog-card-cat">New Program</span>
+            <span class="blog-card-date">May 1, 2026</span>
+          </div>
+          <h3>Taekwondo & Judo Programs Now Open for Enrollment</h3>
+          <p>The SRC Sports Academy is proud to announce two new martial arts programs launching this semester with certified Olympic coaches.</p>
+          <div class="blog-card-footer">
+            <div class="blog-card-author">
+              <div class="author-avatar" aria-hidden="true">SC</div>
+              SRC Council
+            </div>
+            <a href="blog.html" class="btn btn-sm btn-yellow-outline" aria-label="Read more about Taekwondo program">Read More</a>
+          </div>
+        </div>
+      </article>
+      <article class="blog-card reveal" aria-label="Blog post">
+        <div class="blog-card-img">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Handball_Deutschland_Island_-_2015_World_Championships.jpg/640px-Handball_Deutschland_Island_-_2015_World_Championships.jpg" alt="Handball championship" loading="lazy" />
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-card-meta">
+            <span class="blog-card-cat">Achievement</span>
+            <span class="blog-card-date">Apr 22, 2026</span>
+          </div>
+          <h3>Our Handball Team Takes Gold at Inter-University Championships</h3>
+          <p>In a thrilling final, the SRC Handball team defeated rivals 28–22, claiming the regional inter-university gold medal for the third consecutive year.</p>
+          <div class="blog-card-footer">
+            <div class="blog-card-author">
+              <div class="author-avatar" aria-hidden="true">CM</div>
+              Coach Mensah
+            </div>
+            <a href="blog.html" class="btn btn-sm btn-yellow-outline" aria-label="Read more about handball championship">Read More</a>
+          </div>
+        </div>
+      </article>
+      <article class="blog-card reveal" aria-label="Blog post">
+        <div class="blog-card-img">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Gymnastics_at_the_2008_Summer_Olympics_-_Men%27s_artistic_team_final_-_China.jpg/640px-Gymnastics_at_the_2008_Summer_Olympics_-_Men%27s_artistic_team_final_-_China.jpg" alt="Gymnastics training" loading="lazy" />
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-card-meta">
+            <span class="blog-card-cat">Training</span>
+            <span class="blog-card-date">Apr 15, 2026</span>
+          </div>
+          <h3>New Gymnastics Equipment Arrives — Training Intensifies</h3>
+          <p>Thanks to our community sponsors, the gymnastics hall has been upgraded with professional Olympic-standard equipment ahead of the new season.</p>
+          <div class="blog-card-footer">
+            <div class="blog-card-author">
+              <div class="author-avatar" aria-hidden="true">DA</div>
+              D. Asante
+            </div>
+            <a href="blog.html" class="btn btn-sm btn-yellow-outline" aria-label="Read more about gymnastics equipment">Read More</a>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div style="text-align:center;margin-top:3rem;" class="reveal">
+      <a href="blog.html" class="btn btn-primary">View All Posts →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     CTA BANNER
+══════════════════════════════════ -->
+<section style="background:var(--yellow);padding:5rem 4vw;text-align:center;" aria-labelledby="cta-heading">
+  <div class="container">
+    <div class="reveal">
+      <p style="font-family:var(--font-ui);font-size:0.8rem;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:rgba(0,0,0,0.5);margin-bottom:0.75rem;">Join Today</p>
+      <h2 id="cta-heading" style="color:var(--black);font-size:clamp(2rem,5vw,4rem);">Ready to Begin Your Journey?</h2>
+      <p style="color:rgba(0,0,0,0.65);font-size:1.1rem;max-width:480px;margin:1rem auto 2rem;">Register with the SRC Sports Academy and unlock your potential with world-class coaching.</p>
+      <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+        <a href="register.html" class="btn btn-primary" style="background:var(--black);color:var(--white);" aria-label="Register for the academy">Register Free</a>
+        <a href="booking.html" class="btn btn-outline" style="border-color:var(--black);color:var(--black);" aria-label="Book a training session">Book a Session</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     FOOTER
+══════════════════════════════════ -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" style="display:inline-flex;margin-bottom:0.75rem;" aria-label="SRC Sports Academy">
+          <div class="nav-logo-icon" aria-hidden="true">⚡</div>
+          <span class="nav-logo-text">SRC <span>SPORTS</span></span>
+        </a>
+        <p>The SRC Sports Academy — empowering athletes at Pentecost University and beyond through excellence in sports development, coaching, and community engagement.</p>
+        <div class="social-links" aria-label="Social media links">
+          <a href="#" class="social-link" aria-label="Follow us on Facebook">📘</a>
+          <a href="#" class="social-link" aria-label="Follow us on Twitter">🐦</a>
+          <a href="#" class="social-link" aria-label="Follow us on Instagram">📸</a>
+          <a href="#" class="social-link" aria-label="Watch us on YouTube">▶️</a>
+          <a href="#" class="social-link" aria-label="Connect on WhatsApp">💬</a>
+        </div>
+      </div>
+      <nav class="footer-col" aria-label="Quick links">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="new-activities.html">Activities</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="blog.html">Blog</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Sports links">
+        <h5>Sports</h5>
+        <ul>
+          <li><a href="new-activities.html">Football</a></li>
+          <li><a href="new-activities.html">Rugby</a></li>
+          <li><a href="new-activities.html">Wrestling</a></li>
+          <li><a href="new-activities.html">Taekwondo</a></li>
+          <li><a href="new-activities.html">Judo</a></li>
+        </ul>
+      </nav>
+      <div class="footer-col">
+        <h5>Newsletter</h5>
+        <p style="font-size:0.85rem;color:var(--light-gray);margin-bottom:0.75rem;">Get the latest academy news, events, and sports updates delivered to your inbox.</p>
+        <form class="newsletter-form" aria-label="Newsletter subscription">
+          <input type="email" placeholder="Your email address" aria-label="Email address for newsletter" />
+          <button type="submit" aria-label="Subscribe to newsletter">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 SRC Sports Academy — Pentecost University. All rights reserved.</span>
+      <span>
+        Media sourced from <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a> (CC Licences) &amp;
+        <a href="http://search.creativecommons.org/" target="_blank" rel="noopener">CC Search</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<!-- Toast Notification -->
+<div id="globalToast" class="toast" role="alert" aria-live="assertive"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
